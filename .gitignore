@@ -1,0 +1,7 @@
+# Target app is fetched by fetch_juiceshop.sh, not vendored
+/juice-shop/
+*.log
+__pycache__/
+*.pyc
+.venv/
+out/

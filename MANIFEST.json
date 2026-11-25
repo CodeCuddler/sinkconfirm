@@ -1,0 +1,367 @@
+{
+  "harness": "sinkconfirm-harness",
+  "harness_purpose": "A cross-session AI development harness: deterministically reproduce a target app + a confirmation tool, do a round of work, and hand off a tar + instructions so the NEXT session (no memory of this one) can continue without re-deriving context.",
+  "round": 30,
+  "generated_at_utc": "2026-11-24",
+  "pipeline_stage_reached": "ROUND 30 -- SECOND real-world target (Directus), real-world evidence now n=2. Lab tally UNCHANGED (36C/30R/25I over 91; real-world targets stay out of it). Ran the generalized --generic scanner on Directus (directus/directus, commit 4856582, server tree api/, 1277 TS files, has security.md + bug-bounty). 8 discovered shapes -- a DIFFERENT signature mix than Etherpad, exercising the fetch/yaml/query signatures: 5 server_fetch (SSRF) + 2 yaml_load (DoS) + 1 mongo_query_with_req (NoSQLi). ALL 8 held INCONCLUSIVE -- 0 CONFIRMED, 0 false positives. Triage: the 5 fetches are the @ai-sdk/anthropic fetch hook (url fixed to api.anthropic.com, wrapper only rewrites the body) + a fixed telemetry endpoint -- none request-controlled; the 2 yaml.load are bundled seed/config files (not request content; js-yaml v4 load is safe-by-default); the 1 nosqli is a FALSE shape (licenseManager.update(req.body.license_key) is a license method, not a datastore query -- Directus uses knex SQL, not Mongo). No vuln. Two honest tool limitations recorded: mongo_query_with_req over-matches any .update(/.find( taking req.* even on non-datastore receivers; server_fetch flags fetch(url,..) by arg shape so fixed/SDK-bound wrappers are flagged like request-derived ones (distinguishing needs dataflow Stage-1 lacks -> 'shape, held'). Evidence under realworld/directus/. Two real targets now, two clean/held results, zero fabricated findings -- the no-false-positive behavior holds across different codebases and different signatures. verify_harness --deep 22/22. PRIOR (round 29): closed the destructured-spawn false-negative.",
+  "_round22_stage_reached": "FOURTH TARGET: Pixi (Node/Express + MongoDB), the lab's FIRST NoSQL target. Added the DevSlop OWASP MEAN-stack app (vlab) as target app #4. Heaviest stand-up yet: vendored mongod 7.0.14 + database-tools 100.10.0 (verified they run here: glibc 2.39 host vs 2.35 build, backward-compatible); cloned DevSlop/Pixi@cb716a9 and patched for a modern driver (mongodb ^3.7.4, MONGODB_URI env, all 49 mongo.connect((err,db)) call-sites rewritten to driver-v3 (err,client)=>client.db() incl. 2 hardcoded-host test connects the upstream regex misses); npm install --omit=dev --ignore-scripts (434 pkgs); seeded Pixidb from the shipped 192KB dump (1052 docs); web UI :8000, vulnerable API :8090. NEW reset model: mongorestore --drop of a golden Mongo snapshot (vs VAmPI/DVGA SQLite file copy) -- Pixi opens a fresh mongo.connect() per request so restoring the DB is a full reset with no app restart (verified 43->41 users). pixi_confirm.py is self-bootstrapping (_ensure_up starts mongod, seeds if empty, captures golden if missing, starts node). 4 CONFIRMED observed, reset between each (~0.1s), all re-validate: NoSQL injection auth bypass (POST /api/login {\"user\":{\"$gt\":\"\"},\"pass\":{\"$gt\":\"\"}} -> JWT, no creds; control plain-bad-creds denied) [NEW class]; broken auth forged JWT (hardcoded secret owaspbrokenwebapps in server.conf -> forge any _id, read full record incl password via /api/user/info); IDOR (GET /api/picture/:id no ownership check; sibling delete path DOES check creator_id); mass assignment (POST /api/register is_admin:true -> admin; control -> false). HONESTY: /api/search uses $text:{$search} which coerces to string -- NOT operator injection, deliberately not claimed. scoreboard now 5 corpora / 4 target apps. Grand total 31 CONFIRMED / 30 REFUTED / 27 INCONCLUSIVE over 88 candidates. Earlier verdicts untouched. PRIOR (round 21): third target DVGA (GraphQL).",
+  "_round21_stage_reached": "THIRD TARGET: DVGA (GraphQL). Added Damn Vulnerable GraphQL App (Flask+SQLite, vlab) as target app #3 -- new protocol (POST /graphql) and new confirmed class (OS command injection/RCE). Stood up like VAmPI with DVGA's seed-once patch + venv-first PATH (so its os.popen('python3 setup.py') seed uses the venv). 2 CONFIRMED observed + 1 DoS hold, reset between each via golden snapshot, all re-validate: GraphQL introspection enabled (29 types dumped unauth); systemDebug(arg) -> os.popen('ps '+arg) command injection -> RCE (uid=0(root)); query batching/deep recursion DoS held (authorized-scope). SQLAlchemy ORM .like() search checked and NOT claimed as SQLi. scoreboard now 4 corpora / 3 target apps. Grand total 27 CONFIRMED / 30 REFUTED / 27 INCONCLUSIVE over 84 candidates. Earlier verdicts untouched. PRIOR (round 20): second target VAmPI.",
+  "_round19_stage_reached": "PATTERN-BASED GENERALIZATION phase 2: triage + first promotion. A new mongo_where signature flags .find({$where}) clauses, catching routes/trackOrder.ts -- the NoSQL EXFILTRATION sink the same-line req.* signature missed (id is assigned from req.params.id into a local). confirm_discovered_sink now PROMOTES it via a live prover (_confirm_nosql_where_trackorder): benign id -> 1 order, always-true $where injection -> 3 orders => CONFIRMED observed (noSqlOrdersChallenge). First discover->prove->confirm loop closed; NoSQL confirmed x2. Ownership-scope TRIAGE annotates datastore discoveries owner_scoped (keys on UserId/SessionId -> low signal) vs request_selector (higher) vs where_injection (high); holds state the signal level but never dismiss (all stay INCONCLUSIVE). Integrity: 19 curated IDs byte-identical, curated verdicts reproduce (11C/5R/3I); 43/43 re-validate; selftest 17/17; promoted CONFIRMED classified by real class (NoSQL), not 'discovered'. Server-side corpus 40->43. Grand total 21 CONFIRMED / 30 REFUTED / 26 INCONCLUSIVE over 77 candidates. PRIOR (round 18): signature-scanner phase 1.",
+  "_round18_stage_reached": "PATTERN-BASED GENERALIZATION phase 1: the Stage-1-B generator becomes a SIGNATURE-DRIVEN SCANNER. A registry of precise dangerous sink SHAPES (string-built SQL, eval, vm, child_process, mongo-query-with-req, server fetch, substring redirect allowlist, yaml.load, XML entity parse, sendFile-with-req, jwt-verify-with-publicKey) is applied across routes/+lib/+models/ (training/build material excluded). Candidate IDs are sha1(class|rel|line|code), so re-found curated sinks keep identical IDs (verified: 19 curated IDs byte-identical, verdicts unchanged) and coincident matches are deduped; every OTHER match is emitted as evidence_kind discovered_sink and confirmed STRONG_STATIC INCONCLUSIVE by confirm_discovered_sink (reachable shape, no prover, never 'safe', never CONFIRMED). 21 new shapes discovered (16 data-access-with-request-selector, 2 yaml.load, 1 jwt verify sibling, 1 xml parse, 1 vm). Server-side corpus 19->40. Grand total 20 CONFIRMED / 30 REFUTED / 24 INCONCLUSIVE over 74 candidates (confirmed/refuted unchanged from round 16; +21 discovered holds). selftest 17/17. PRIOR (round 17): CAPSTONE full-pipeline regression + expanded self-attack suite.",
+  "_round17_stage_reached": "CAPSTONE: full-pipeline regression + expanded self-attack suite (no new vuln class). Re-ran BOTH corpora end-to-end: frontend 34 (multi-engine) reproduced 9 CONFIRMED / 25 REFUTED with ZERO per-id diff vs the frozen baseline; server-side 19 = 11 CONFIRMED / 5 REFUTED / 3 INCONCLUSIVE, all re-validate; zero reset failures / strategy errors across both. Grand total unchanged 20 CONFIRMED / 30 REFUTED / 3 INCONCLUSIVE over 53 candidates. selftest.py grown 15->17: now asserts no server-side strategy (SQLi/SSTI/NoSQL/XXE/SSRF/IDOR/weak-cred/change-pw/forged-JWT/redirect) can return CONFIRMED offline (each -> STRONG_STATIC INCONCLUSIVE), and DoS sinks are never CONFIRMED. No generator/strategy/verdict/contract/oracle change. PRIOR (round 16): FORGED JWT (RS256->HS256 confusion).",
+  "_round16_stage_reached": "FORGED JWT (RS256->HS256 algorithm confusion) added, CONFIRMED observed. lib/insecurity.ts verifies tokens with the RSA public key and no algorithm allowlist, so an HS256 token HMAC-signed with that public key is accepted (A_a16592ff). The confirmer reads encryptionkeys/jwt.pub, manually HMAC-forges an HS256 admin token (a standard JWT lib refuses this, which is the point), presents it, and observes jwtForgedChallenge solve. Server-side corpus 18->19: 11 CONFIRMED / 5 REFUTED / 3 INCONCLUSIVE. Grand total 20 CONFIRMED / 30 REFUTED / 3 INCONCLUSIVE over 53 candidates. New detector + _confirm_forged_jwt + scoreboard class; no change to any earlier verdict/contract/oracle. PRIOR (round 15): BROKEN AUTHENTICATION (weak credential + change-password).",
+  "_round15_stage_reached": "BROKEN AUTHENTICATION added (two sinks, both CONFIRMED observed). Weak seeded credential (A_6a5b5bdc, data/static/users.yml): admin@juice-sh.op/admin123 -> admin session (weakPasswordChallenge). Change-password without current password (A_fe103a33, routes/changePassword.ts): current checked only `if (currentPassword)`, so GET /rest/user/change-password?new=&repeat= with no current changes the password -> new password authenticates, old one fails (changePasswordBenderChallenge). Server-side corpus 16->18: 10 CONFIRMED / 5 REFUTED / 3 INCONCLUSIVE. Grand total 19 CONFIRMED / 30 REFUTED / 3 INCONCLUSIVE over 52 candidates. New generator scan_broken_auth (lane A_), confirmer confirm_broken_auth, DISPATCH + scoreboard classes; no change to any earlier verdict/contract/oracle. PRIOR (round 14): BROKEN ACCESS CONTROL (IDOR) + UNVALIDATED REDIRECT.",
+  "_round14_stage_reached": "BROKEN ACCESS CONTROL (IDOR) + UNVALIDATED REDIRECT added, both CONFIRMED observed. IDOR (B_30418413, routes/basket.ts retrieveBasket): GET /rest/basket/:id has isAuthorized() but no ownership check -- a freshly-registered user read seeded baskets 1-3 (other accounts' data). Open redirect (R_c3242b6e, lib/insecurity.ts isRedirectAllowed): allowlist uses url.includes(allowedUrl), so a URL containing an allowlisted address as a substring redirects off-site -> observed 302 to attacker.example. Server-side corpus 14->16: 8 CONFIRMED / 5 REFUTED / 3 INCONCLUSIVE. Grand total 17 CONFIRMED / 30 REFUTED / 3 INCONCLUSIVE over 50 candidates; 9 confirmed classes. New generator scanners + confirmer strategies + DISPATCH + scoreboard classes; no change to any earlier verdict/contract/oracle. PRIOR (round 13): DoS class cataloged under an authorized-scope policy.",
+  "_round13_stage_reached": "DoS (resource-exhaustion) class cataloged under an authorized-scope policy. Added two DoS detectors to sinkaudit-stage1b (yaml.load memory bomb in routes/fileUpload.ts -> yamlBombChallenge S_217cada2; XML entity expansion in lib/xml.ts -> xxeDosChallenge S_0a207493); with the existing b2bOrder vm sink (S_be430f6a) the server-side corpus is 14 candidates: 6 CONFIRMED / 5 REFUTED / 3 INCONCLUSIVE. The 3 DoS sinks are cataloged with reachability evidence and HELD at STRONG_STATIC 'reachable, not detonated' -- explicitly never 'safe'. They are NOT auto-confirmed because confirming a DoS means sending a resource-exhaustion payload (a deliberate outage), authorized only against an isolated instance the tester owns (private-engagement/offline posture; public programs forbid DoS); strategies_serverside._hold_dos records that _DOS_SCOPE boundary and the confirmer sends no DoS payload. The generator detectors are static source identification only (no shipped payloads). Grand total across both corpora: 15 CONFIRMED / 30 REFUTED / 3 INCONCLUSIVE over 48 candidates. PRIOR (round 12): XXE + SSRF added to the server-side corpus.",
+  "_round12_stage_reached": "XXE + SSRF added to the server-side corpus. Extended sinkaudit-stage1b with two detectors (XXE in routes/fileUpload.ts, SSRF in routes/profileImageUrlUpload.ts) and strategies_serverside.py with their confirmations. Both CONFIRMED (observed): XXE discloses /etc/passwd via an uploaded external-entity XML (S_cbfc8c8d); SSRF makes the server fetch an internal endpoint and exfiltrates its body via the saved profile image (S_2a2b6d03). Server-side corpus 10->12 candidates: 6 CONFIRMED / 5 REFUTED / 1 INCONCLUSIVE. Grand total across both corpora: 15 CONFIRMED / 30 REFUTED / 1 INCONCLUSIVE over 46 candidates. All re-validate; reset-between clean; scoreboard.py classifies the new classes. No change to the frontend corpus or any existing verdict. PRIOR (round 11): CONSOLIDATED SCOREBOARD across both corpora (readability).",
+  "_round11_stage_reached": "CONSOLIDATED SCOREBOARD across both corpora (readability). Added sinkconfirm/scoreboard.py, which reads every frozen results file, groups verdicts by corpus and vuln class, names every CONFIRMED, and writes sinkconfirm/CONSOLIDATED_SCOREBOARD.md -- so a human (or the next session) sees the whole picture in one glance and never conflates one corpus's CONFIRMED count with another's. Grand total across the two corpora: 13 CONFIRMED / 30 REFUTED / 1 INCONCLUSIVE over 44 candidates (Frontend DOM-XSS 9/25/0; Server-side+PP+clobbering 4/5/1). No tool/verdict/generator changes this round. PRIOR (round 10): NEW VULN CLASSES via a SECOND upstream generator (the last coverage gap).",
+  "_round10_stage_reached": "NEW VULN CLASSES via a SECOND upstream generator (the last coverage gap). Added sinkaudit-stage1b/ (engine serverside-flow-1), a static read-only generator that emits schema-1.0 candidates for the classes the frontend DOM-taint engine cannot: server_injection, prototype_pollution, dom_clobbering. Added strategies_serverside.py to the confirmer (same four-label contract) and dispatched the three new evidence_kinds. Ran 10 new candidates live with --isolate --reset-between: 4 CONFIRMED (observed, server-tier/engine-independent) = SQLi login bypass (admin JWT), UNION SQLi (unique sentinel + exfiltrated creds), SSTI (#{73*1009}=73657), NoSQL operator injection ({$ne:-1} multi-update modified=29); 5 REFUTED (positive evidence) = captcha eval (server-generated arg), 3x prototype_pollution (key not attacker-controlled + observed live non-pollution), dom_clobbering (innerHTML delivery sinks exist but ZERO clobberable-named-reference consumers -> no gadget); 1 INCONCLUSIVE (strong_static, explicitly NOT safe) = b2bOrder vm sink (reachable but detonation is a deliberate DoS, not run in a shared harness). Minimal integration: contract.py accepts the new engine + vuln_class accessor; strategies.py DISPATCH gains 3 kinds. Existing 34-candidate frontend corpus/verdicts, contract, oracle, reset untouched; selftest 15/15; per-candidate reset clean on all 10. PRIOR: MULTI-ENGINE CONFIRMATION (round 9) -- all 9 frontend CONFIRMEDs reproduce on chromium+firefox+webkit.",
+  "_round9_stage_reached": "MULTI-ENGINE CONFIRMATION -- the #1 open gap, closed. With full network access, installed the two engines never downloadable before (Firefox, WebKit) and ran the FULL confirmation matrix for real across chromium + firefox + webkit, reset between every candidate. ALL 9 CONFIRMED candidates fire on ALL THREE engines (each candidate's unique token matched per-engine; spot-checked raw detail = real execution, not empty/errored). Verdicts UNCHANGED (9 CONFIRMED / 25 REFUTED / 0 INCONCLUSIVE; per-id diff vs the frozen chromium baseline == none); evidence under every CONFIRMED is now strictly richer (engines_confirmed=[chromium,firefox,webkit]). The prior 'scoped to chromium; firefox/webkit untested' caveat is retired. setup.sh now provisions all three engines (playwright install chromium firefox webkit + install-deps webkit, best-effort) and the printed run command uses --engines auto; a chromium-only host still reproduces identical verdicts via honest degradation (available_engines reports only engines that launch). No strategy/oracle/contract/corpus change -- the matrix machinery has existed since Stage 3; this is its first real Firefox+WebKit run. Run health: 34/34 resets ok, 0 reset_failed / 0 strategy error / 0 retry.",
+  "pipeline_layout": {
+    "stage1_generator": "sinkaudit-stage1/ (run: python3 sinkaudit-stage1/sinkaudit.py juice-shop/frontend/src -o out)",
+    "stage1_output_frozen": "candidates/juice-shop-frontend/candidates.jsonl (+ touchpoints.linked.json) -- the INPUT sinkconfirm consumes; shipped so no regeneration is required; regeneration reproduces identical IDs",
+    "target_app": "juice-shop/",
+    "stage2_confirmer": "sinkconfirm/"
+  },
+  "stages": [
+    {
+      "stage": "Stage 1 (sinkaudit-stage1/, SHIPPED)",
+      "what": "deterministic static taint candidate generator (tree-sitter, engine ast-flow-1); scans juice-shop/frontend/src, emits candidates.jsonl schema 1.0 + touchpoints.linked.json; asserts NO verdicts. Included in the tarball as sinkaudit-stage1/; its frozen output is in candidates/."
+    },
+    {
+      "stage": "Stage 2",
+      "what": "four-way epistemic evidence contract (OBSERVED/STRONG_STATIC/ASSUMED/UNDETERMINED) + runtime oracle; first CONFIRMED/REFUTED/INCONCLUSIVE pass",
+      "report": "REPORT.md"
+    },
+    {
+      "stage": "Stage 3",
+      "what": "identity x engine confirmation matrix; per-sink mitigation modeling; per-candidate execution tokens (fixes cross-contamination false-CONFIRMED)",
+      "report": "REPORT_STAGE3.md"
+    },
+    {
+      "stage": "Stage 3.1",
+      "what": "overlay dismissal + click-to-reach interaction hooks",
+      "report": "REPORT_STAGE3.md (appendix)"
+    },
+    {
+      "stage": "Stage 4",
+      "what": "write-then-read source-control prover for server-mediated sinks",
+      "report": "REPORT_STAGE4.md"
+    },
+    {
+      "stage": "Stage 5",
+      "what": "backward source-resolution for sink_only leads with no recovered source",
+      "report": "REPORT_STAGE5.md"
+    },
+    {
+      "stage": "Robustness round",
+      "what": "off-target request abort (browser scoped to target host); --isolate killable child-process timeout",
+      "report": "REPORT_CAPSTONE.md"
+    },
+    {
+      "stage": "Round 2",
+      "what": "self-hosted VT323 font (offline build, no Google Fonts dependency); per-candidate Juice Shop reset (kill/wipe-db/relaunch before EVERY candidate, not once per run), which surfaced and fixed a real kill-by-substring bug (see REPORT_ROUND2.md) that had been silently not-killing the server; full project now ships WITH the built OWASP server; this MANIFEST + HANDOFF.md",
+      "report": "REPORT_ROUND2.md"
+    },
+    {
+      "stage": "Round 3",
+      "what": "fuzz campaign (sinkconfirm/fuzz_sanitizelegacy.py): 136 systematically generated bypass candidates across 8 dangerous vectors x 17 technique families, triaged through the REAL sanitizeLegacy regex in a REAL node process, every structural survivor verified LIVE end-to-end -- zero executions, backed by a structural soundness argument -> the data-export candidate (A_F_97fa06d6) moves from INCONCLUSIVE to REFUTED",
+      "report": "REPORT_FUZZ_CAMPAIGN.md"
+    },
+    {
+      "stage": "Round 4",
+      "what": "score-board challenge.description write-path search (strategies.py::_scoreboard_description_proof): proved the value is seed-time-only (bundled challenges.yml + config) AND every runtime API write path is denied via security.denyAll() registered before finale -- observed live: POST/PUT/PATCH/DELETE all 401 incl. as admin, GET list 200 -- AND no server code writes the description column. A_F_b8864ee7 moves INCONCLUSIVE -> REFUTED(observed). ALL 34 candidates now verdicted; ZERO INCONCLUSIVE.",
+      "report": "REPORT_SCOREBOARD.md"
+    },
+    {
+      "stage": "Round 5",
+      "what": "PACKAGING/HANDOFF FIX: a prior tarball shipped only the confirmer + target, omitting the Stage-1 candidate generator AND the candidates.jsonl it consumes, and the run command pointed at a <path-to-candidates.jsonl> that did not exist -- which confused the next session. Now the tarball ships sinkaudit-stage1/ (the generator) and candidates/juice-shop-frontend/ (its frozen output); setup.sh verifies candidates are present and prints a copy-paste run command with real paths; HANDOFF.md explains the full pipeline, where candidates come from, and a verified regeneration recipe. No tool/verdict changes.",
+      "report": "HANDOFF.md (What is in the tarball / Regenerating the candidates)"
+    },
+    {
+      "stage": "Round 6",
+      "what": "added EGRESS.md: the egress allowlist (required domains + wildcard forms + what to leave blocked) so a fresh restricted-sandbox session can allow the right hosts BEFORE setup.sh and have npm/pip/Playwright downloads succeed. Derived from the real install chain (registry.npmjs.org, pypi.org/files.pythonhosted.org, cdn.playwright.dev->playwright.download.prss.microsoft.com). Wired into setup.sh (heads-up near top) and HANDOFF.md (tarball map + egress note). No tool/verdict changes.",
+      "report": "EGRESS.md"
+    },
+    {
+      "stage": "Round 7",
+      "what": "ENVIRONMENT REPRODUCIBILITY, found by actually standing the harness up on a fresh sandbox that differed from the build host in two ways setup.sh had silently relied on. FIX 1 (sqlite3): a fresh `npm install --ignore-scripts` never builds sqlite3's native node_sqlite3.node, so `node build/app` died on boot with 'Cannot find module node_sqlite3.node'; setup.sh now runs `npm rebuild sqlite3` (conditional on the binary missing) to fetch the prebuilt/compile it. FIX 2 (lsof): the build host had lsof; this one did not, and target.py::reset_target()'s kill-the-listener step used lsof ONLY -> with lsof absent it killed nothing, the old server survived, its DB was deleted under it, the relaunch hit 'port in use', and EVERY candidate degraded to reset_failed/INCONCLUSIVE (functionally identical to the round-2 kill-by-substring bug). Fixed in two layers: setup.sh installs lsof, and target.py::_kill now finds the listening pid via lsof -> ss -> fuser -> a pure-/proc scan (new _listening_pids/_proc_listening_pids helpers), so the reset works on any Linux host with no assumed tool. EGRESS.md gained archive.ubuntu.com/security.ubuntu.com (apt lsof) and objects.githubusercontent.com (sqlite3 release asset). Re-validated: A_F_cc95cb50 -> CONFIRMED(observed, with PoC) and A_F_6ee6348e -> REFUTED(strong_static), both MATCH the shipped results.jsonl. No confirmation-logic or verdict changes.",
+      "report": "REPORT_ROUND7.md"
+    },
+    {
+      "stage": "Round 8",
+      "what": "VERIFIED CLEAN REPRODUCTION ON A THIRD HOST + launch-kill hardening. Reproduced the whole environment from the round-7 tarball on a host that differed again (Node v22.22.0 vs round-7's v22.22.2 -- still below the Angular ^22.22.3 gate so the sed patch applied; Python 3.13.15 vs 3.12.3; lsof+fuser present, ss absent; node_modules shipped empty and the sqlite3 addon absent). setup.sh handled all of it with NO edits: lockfile reinstall + `npm rebuild sqlite3` ('rebuilt dependencies successfully') + Angular node-version patch, server up first try. Ran the FULL pass (34 candidates, --isolate --reset-between): 9 CONFIRMED / 25 REFUTED / 0 INCONCLUSIVE, per-id verdict+strength diff vs the frozen sample_results/results.jsonl == NONE; 34/34 resets ok (~5.3s, DB wiped each), 0 reset_failed / 0 strategy error / 0 retry; pass took 6m14s. CORRECTION (only code change): setup.sh's launch step freed :3000 via `lsof -i:3000` ONLY -- the exact single-tool dependency round 7 removed from target.py::_kill, one layer up; harmless where lsof exists, a silent no-op on a host without it. setup.sh now uses a _listeners_3000 function mirroring target.py's chain (lsof -> ss -> fuser -> pure-/proc via python3); verified both the lsof and /proc paths find the live PID. No confirmation/verdict logic touched; no egress changes (full-domain access this round, every download succeeded first try).",
+      "report": "REPORT_ROUND8.md"
+    },
+    {
+      "stage": "Round 20 (this delivery)",
+      "what": "SECOND TARGET: VAmPI (vlab). First confirmation of vulns on a different app -> the evidence contract + reset model generalize beyond Juice Shop. VAmPI (Flask+SQLite vulnerable REST API from vlab-9.zip) stood up directly under gunicorn (container has no systemd) with a golden-snapshot reset shim. vlab-integration/vampi_confirm.py reuses ConfirmResult; 4 CONFIRMED observed, reset-between ~2s, all re-validate: excessive data exposure (/users/v1/_debug cleartext passwords), mass assignment (register admin:true), username enumeration (login errors differ), broken function-level authz (PUT /users/v1/{u}/password -> account takeover). scoreboard.py now multi-target (3). Grand total 25/30/26 over 81. Juice Shop verdicts untouched. vlab/ not bundled (separate zip). Next vlab targets: DVGA (GraphQL), NodeGoat/Pixi (Node+Mongo NoSQLi), PHP apps.",
+      "report": "REPORT_ROUND20.md"
+    },
+    {
+      "stage": "Round 19",
+      "what": "PATTERN-BASED GENERALIZATION phase 2: triage + first promotion. New mongo_where signature (.find({$where})) catches routes/trackOrder.ts, the NoSQL exfiltration sink phase-1's same-line req.* signature missed (request value reaches $where via a local). confirm_discovered_sink promotes it with a live prover (_confirm_nosql_where_trackorder): benign id -> 1 order vs always-true $where injection -> 3 orders => CONFIRMED observed. First discover->prove->confirm; NoSQL x2. Ownership-scope triage: datastore discoveries tagged owner_scoped / request_selector / where_injection so the 10 routine owner-scoped lookups separate from the 6 higher-signal leads (annotation only; all stay INCONCLUSIVE). 19 curated IDs byte-identical; curated verdicts reproduce; 43/43 re-validate; selftest 17/17. Server-side 40->43. Grand total 21/30/26 over 77.",
+      "report": "REPORT_ROUND19.md"
+    },
+    {
+      "stage": "Round 18",
+      "what": "PATTERN-BASED GENERALIZATION phase 1. sinkaudit-stage1b becomes a signature-driven scanner: a SIGNATURES registry of precise dangerous shapes applied across routes/+lib/+models/ (codefixes/codechallenges/scripts excluded). IDs are sha1(class|rel|line|code) so re-found curated sinks keep identical IDs -- 19 curated IDs verified byte-identical, all curated verdicts reproduce (11/5/3 server-side). Coincident matches deduped by rel:line; every other match -> evidence_kind discovered_sink -> confirm_discovered_sink holds it STRONG_STATIC INCONCLUSIVE (reachable shape, no prover, never safe/CONFIRMED). 21 new shapes found (16 datastore-query-with-request-selector across address/basketItems/delivery/deluxe/order/orderHistory/payment/wallet/updateUserProfile, 2 yaml.load, 1 jwt verify sibling in insecurity.ts, 1 xml parse, 1 vm in xml.ts). Server-side corpus 19->40. Grand total 20/30/24 over 74 (confirmed/refuted unchanged; +21 discovered holds). selftest 17/17. Next phase: promote discovered sinks to dedicated provers; add dataflow to triage routine owner-scoped lookups.",
+      "report": "REPORT_ROUND18.md"
+    },
+    {
+      "stage": "Round 17",
+      "what": "CAPSTONE: full-pipeline regression + expanded self-attack suite, no new class. Re-ran both corpora: frontend 34 multi-engine = 9 CONFIRMED / 25 REFUTED, ZERO diff vs frozen baseline; server-side 19 = 11/5/3, all re-validate; zero reset failures/strategy errors. selftest 15->17: added (a) every server-side strategy must degrade to STRONG_STATIC INCONCLUSIVE offline (no CONFIRMED without a live observed signal), (b) DoS sinks never CONFIRMED. Grand total unchanged 20/30/3 over 53. No generator/strategy/verdict/contract/oracle change.",
+      "report": "REPORT_ROUND17.md"
+    },
+    {
+      "stage": "Round 16",
+      "what": "FORGED JWT (RS256->HS256 algorithm confusion), CONFIRMED observed. lib/insecurity.ts verifies with the RSA public key and no algorithm allowlist (A_a16592ff); an HS256 token HMAC-signed with that public key is accepted. Confirmer reads encryptionkeys/jwt.pub, hand-forges the token (hmac, since a standard JWT lib refuses an asymmetric key as HMAC secret -- the very guard the app lacks), presents it, observes jwtForgedChallenge solve. New forged_jwt detector + _confirm_forged_jwt + scoreboard class. Server-side corpus 18->19: 11 CONFIRMED / 5 REFUTED / 3 INCONCLUSIVE. Grand total 20/30/3 over 53 candidates. 19/19 re-validate; reset-between clean; no earlier verdict/contract/oracle change.",
+      "report": "REPORT_ROUND16.md"
+    },
+    {
+      "stage": "Round 15",
+      "what": "BROKEN AUTHENTICATION, two sinks, both CONFIRMED observed. Weak seeded credential A_6a5b5bdc (data/static/users.yml): admin@juice-sh.op/admin123 -> admin session. Change-password without current A_fe103a33 (routes/changePassword.ts): current-password check runs only if supplied, so omitting it changes the password -> new password logs in, old one fails. New generator scan_broken_auth (lane A_), confirmer confirm_broken_auth, DISPATCH + scoreboard classes. Server-side corpus 16->18: 10 CONFIRMED / 5 REFUTED / 3 INCONCLUSIVE. Grand total 19/30/3 over 52 candidates. 18/18 re-validate; reset-between clean; no earlier verdict/contract/oracle change.",
+      "report": "REPORT_ROUND15.md"
+    },
+    {
+      "stage": "Round 14",
+      "what": "BROKEN ACCESS CONTROL (IDOR) + UNVALIDATED REDIRECT, both CONFIRMED observed. IDOR B_30418413 (routes/basket.ts retrieveBasket): GET /rest/basket/:id authenticated-but-not-authorized -> a fresh user read seeded baskets 1-3 (other accounts). Open redirect R_c3242b6e (lib/insecurity.ts isRedirectAllowed): substring .includes() allowlist -> 302 to attacker.example via an allowlisted substring. New generator scanners scan_access_control/scan_open_redirect (lane B_/R_), confirmer confirm_access_control/confirm_open_redirect, DISPATCH + scoreboard classes. Server-side corpus 14->16: 8 CONFIRMED / 5 REFUTED / 3 INCONCLUSIVE. Grand total 17/30/3 over 50 candidates, 9 confirmed classes. 16/16 re-validate; reset-between clean; no change to any earlier verdict/contract/oracle.",
+      "report": "REPORT_ROUND14.md"
+    },
+    {
+      "stage": "Round 13",
+      "what": "DoS (resource-exhaustion) class cataloged under an authorized-scope policy. Two new DoS detectors in sinkaudit-stage1b (yaml.load billion-laughs in routes/fileUpload.ts -> yamlBombChallenge, S_217cada2; XML entity expansion in lib/xml.ts -> xxeDosChallenge, S_0a207493) plus the existing b2bOrder vm sink (S_be430f6a) = 3 DoS sinks. All HELD at STRONG_STATIC 'reachable, not detonated', never 'safe'. Confirming a DoS sends a resource-exhaustion payload (a deliberate outage) and is authorized ONLY against an isolated instance the tester owns (private-engagement/offline posture; public bug-bounty scope forbids DoS) -- so strategies_serverside._hold_dos catalogs them and the confirmer sends NO DoS payload; detectors are static source-ID only, no shipped payloads. To upgrade to OBSERVED on an authorized isolated instance: send the payload, observe HTTP 503 / vm-timeout error vs a benign control, and let --reset-between recover the target. Server-side corpus 12->14: 6 CONFIRMED / 5 REFUTED / 3 INCONCLUSIVE. Grand total 15 CONFIRMED / 30 REFUTED / 3 INCONCLUSIVE over 48 candidates. No change to any prior verdict/contract/oracle.",
+      "report": "REPORT_ROUND13.md"
+    },
+    {
+      "stage": "Round 12",
+      "what": "XXE + SSRF added to the server-side corpus (classes serverside-flow-1). Two new detectors in sinkaudit-stage1b (XXE: routes/fileUpload.ts parseXmlString; SSRF: routes/profileImageUrlUpload.ts fetch(imageUrl)) and two new confirm strategies. BOTH CONFIRMED observed: XXE (S_cbfc8c8d) discloses /etc/passwd contents in the /file-upload response via an external-entity XML; SSRF (S_2a2b6d03) points the profile-image URL at the internal /rest/admin/application-version, the server fetches it, and reading the saved image path back returns the internal {\"version\":\"20.2.0\"} JSON (server-side fetch + body exfiltration, proven without relying on the challenge's abused_ssrf_bug string match). Server-side corpus 10->12: 6 CONFIRMED / 5 REFUTED / 1 INCONCLUSIVE. Grand total 15 CONFIRMED / 30 REFUTED / 1 INCONCLUSIVE over 46 candidates. XXE-DoS not added (DoS policy). All 12 re-validate; reset-between clean. No frontend-corpus or existing-verdict change.",
+      "report": "REPORT_ROUND12.md"
+    },
+    {
+      "stage": "Round 11",
+      "what": "CONSOLIDATED SCOREBOARD for readability. sinkconfirm/scoreboard.py reads every frozen results file (both corpora), groups verdicts by corpus and vuln class, names every CONFIRMED, and writes sinkconfirm/CONSOLIDATED_SCOREBOARD.md. Keeps the two corpora's CONFIRMED counts distinct so they are not conflated. Grand total: 13 CONFIRMED / 30 REFUTED / 1 INCONCLUSIVE across 44 candidates (Frontend DOM-XSS 9/25/0 via ast-flow-1; Server-side+PP+clobbering 4/5/1 via serverside-flow-1). Confirmed by class: DOM/stored XSS x9, SQLi x2, SSTI x1, NoSQL x1. No tool/verdict/generator/corpus changes; a documentation+tooling round. HANDOFF gained a 'Reading the results across corpora' table.",
+      "report": "sinkconfirm/CONSOLIDATED_SCOREBOARD.md"
+    },
+    {
+      "stage": "Round 10",
+      "what": "NEW VULN CLASSES via a second upstream generator. sinkaudit-stage1b/sinkaudit_serverside.py (engine serverside-flow-1) statically scans routes/+lib/+frontend and emits schema-1.0 candidates for server_injection / prototype_pollution / dom_clobbering -- the classes the frontend DOM-taint engine (ast-flow-1) cannot emit. strategies_serverside.py confirms them under the SAME four-label contract. 10 candidates, live + reset-between: 4 CONFIRMED observed (SQLi login bypass -> admin JWT; UNION SQLi -> unique sentinel + exfiltrated email::password_hash; SSTI #{73*1009}=73657; NoSQL {$ne:-1} multi-update modified=29) -- all server-tier so engine-independent; 5 REFUTED strong_static with positive evidence (captcha eval arg is server-generated; 3x prototype_pollution key-not-attacker-controlled + observed live __proto__ non-pollution; dom_clobbering = innerHTML delivery sinks present but ZERO clobberable consumers); 1 INCONCLUSIVE strong_static NOT-safe (b2bOrder vm sink, DoS detonation withheld in a shared harness). contract.py accepts engine serverside-flow-1 + vuln_class accessor; strategies.py DISPATCH +3 kinds. Existing 34-candidate corpus/verdicts, oracle, reset, contract untouched; selftest 15/15; all 10 records re-validate against the honesty invariants. Prototype pollution + DOM clobbering have no intended challenge in this version -- reported as evidence-backed negatives, not invented findings.",
+      "report": "REPORT_ROUND10.md"
+    },
+    {
+      "stage": "Round 9",
+      "what": "MULTI-ENGINE CONFIRMATION -- closes the long-standing #1 open gap (only chromium had ever been downloadable). Installed Firefox + WebKit via Playwright (install-deps webkit for system libs) and ran the FULL 34-candidate matrix across chromium+firefox+webkit under --isolate --reset-between. ALL 9 CONFIRMED candidates fire on ALL THREE engines -- each candidate's unique execution token matched per-engine (spot-checked raw per-engine detail: real execution on firefox and webkit, e.g. tokens SC-search-31d669 / SC-prod-cd469d / SC-email-5bfc9e, not empty/errored). Verdicts UNCHANGED (9/25/0; per-id verdict+strength diff vs the frozen chromium baseline, preserved as sample_results/results.chromium-only.jsonl, == NONE). The one OBSERVED refutation (score-board, A_F_b8864ee7) is engine-independent (live write-probe + static origin), unaffected. setup.sh now provisions all three engines (playwright install chromium firefox webkit + install-deps webkit, best-effort) and prints which actually launch; printed run command uses --engines auto; a chromium-only host still reproduces identical verdicts via honest degradation. Canonical results promoted to the 3-engine run. No strategy/oracle/contract/corpus change. Run health: 34/34 resets ok, 0 reset_failed / 0 strategy error / 0 retry.",
+      "report": "REPORT_ROUND9.md"
+    },
+    {
+      "stage": "Round 21 (this delivery)",
+      "what": "THIRD TARGET DVGA (GraphQL). vlab-integration/dvga_confirm.py: 2 CONFIRMED observed (GraphQL introspection enabled; systemDebug os-command-injection -> RCE uid=0(root)) + 1 DoS hold (batching/deep recursion, authorized-scope), reset between each via vlab golden snapshot. New protocol surface + new confirmed class. Same ConfirmResult contract; ORM .like() search correctly NOT claimed as SQLi. scoreboard 4 corpora / 3 apps. Grand total 27/30/27 over 84. Next: NodeGoat/Pixi (Node+Mongo NoSQLi), then PHP apps.",
+      "report": "REPORT_ROUND21.md"
+    },
+    "round22: FOURTH TARGET Pixi (Node/Express + MongoDB), first NoSQL target. Vendored mongod 7.0.14 + db-tools; patched DevSlop/Pixi@cb716a9 to driver v3; mongorestore --drop golden-snapshot reset (new model). pixi_confirm.py self-bootstraps the stack. 4 CONFIRMED observed (NoSQL auth bypass [new class], forged-JWT broken auth, IDOR, mass assignment); /api/search $text search checked and NOT over-claimed. scoreboard 5 corpora / 4 apps; grand total 31C/30R/27I over 88.",
+    "round23: FIFTH TARGET NodeGoat (OWASP Top 10 for Node.js, Express+MongoDB), 2nd NoSQL target, reused Pixi mongo lifecycle (own mongod :27018) + mongorestore reset; CSRF-aware session confirmer. 3 CONFIRMED observed: server-side JS injection/RCE via eval() [new class], NoSQL $where injection, IDOR. ALSO added per-lab coverage table (confirmed vs each app's own documented vuln count, cited denominators): Juice Shop 21/116, VAmPI 4/7, DVGA 2/21, Pixi 4/10, NodeGoat 3/10; all labs 34/164 (21%). scoreboard 6 corpora / 5 apps; grand total 34C/30R/27I over 91.",
+    "round24: VERIFICATION + HANDOFF-INTEGRITY GATE (no new verdicts; tally proven, not restated). Reproduced from the round-23 tarball on a fresh host (Node 22.23.5 / Python 3.13.18 / chromium-only, honest --engines auto degradation). Full live regression both Juice Shop corpora with --isolate --reset-between: frontend 9C/25R and server-side 12C/5R/26I, per-id verdict+strength diff vs the frozen baselines == NONE (77/77 resets ok); live selftest 17/17; all 91 frozen records re-validate. NEW: verify_harness.py (tarball root) -- offline one-command gate: CONTRACT (every verdict re-validates) + TALLY (results==MANIFEST, grand & per-lab) + SCOREBOARD (byte-identical regen) + BIJECTION (verdict<->candidate) + SELFTEST (offline). 20/20 green; teeth proven by 3 fault-injection tests (each trips exactly the right check and exits 1). Reuses scoreboard.CORPORA/KNOWN_VULNS as single source of truth; wired into setup.sh as a final non-fatal gate. Grand total unchanged 34C/30R/27I over 91, 6 corpora / 5 apps.",
+    "round25: CANDIDATE-REGENERATION DETERMINISM mechanized (no new verdicts; tally unchanged & proven). Installed tree-sitter, re-ran both Stage-1 generators from source: frontend 34 + server-side 43 candidates reproduce the frozen candidates.jsonl with identical id-sets AND full-record equality (0 diffs) -- the long-claimed 'stable content-hash IDs' invariant, finally proven. NEW: verify_harness.py CHECK 6 (--deep) regenerates each corpus to a temp dir and asserts id-set + full-record equality vs frozen; skips honestly when tree-sitter/source absent. 22/22 with --deep; teeth proven (tamper one frozen record -> CHECK 6 fails naming the id, exit 1). GENERATORS table = single source of truth for determinism-checked generators. Grand total unchanged 34C/30R/27I over 91, 6 corpora / 5 apps.",
+    "round26: NEW CONFIRMED VULN (tally changes 34->35 CONFIRMED, 27->26 INCONCLUSIVE). Wrote a live prover for the discovered NoSQL $where sink at routes/showProductReviews.ts:36 (_confirm_nosql_where_showreviews), mirroring the track-order $where prover. Confirmed via a read-only exfiltration differential: benign GET /rest/products/1/reviews = 2 rows, injected '1 || 1==1' = 29 rows (all products). OBSERVED evidence; nothing modified; the sink's DoS/sleep path left unconfirmed by policy. Exactly one verdict changed (X_f5ee0688); baseline patched surgically (canonical provenance preserved). Selftest trap added (18 live/10 offline). Scoreboard regenerated. GRAND TOTAL 35C/30R/26I over 91; Juice Shop 22/116. verify_harness --deep 22/22.",
+    "round27: SECOND NEW CONFIRMED VULN (35->36 CONFIRMED, 26->25 INCONCLUSIVE). Promoted the forged-JWT sink (lib/insecurity.ts:55: expressJwt({secret:publicKey}) / jws.verify, no alg allowlist, express-jwt@0.1.3) via _confirm_forged_jwt_none: forged alg:none admin token accepted at isAuthorized()-gated GET /api/Users (no-token 401 / garbage 401 / forged 200, returns user records). Read-only PoC. Honesty finding: the remaining mongo_query_with_req shapes are mostly Sequelize SQL false-shapes (wallet/payment/address/...), correctly LEFT HELD, not force-confirmed. One verdict changed (X_f19c0c31); baseline patched surgically. Selftest trap generalized to all promoted provers (18 live/10 offline). Fixed scoreboard label bug (auth_bypass substring -> SQLi); poc type now forged_jwt_alg_none. GRAND TOTAL 36C/30R/25I over 91; Juice Shop 23/116. verify_harness --deep 22/22.",
+    "round28: GENERALIZED sinkaudit-stage1b to arbitrary Node trees (--generic: skip juice-shop curated probes + routes/ gate, run SIGNATURES discovery over a configurable tree with deps/test/CLI/frontend excludes) + a precision fix (import/re-export lines are no longer flagged as sinks -- a sink is a call site). Juice Shop output BYTE-IDENTICAL (verify_harness --deep). FIRST REAL-WORLD TARGET: Etherpad 3.3.22 (commit 9f78b1e) -> 1 discovered server_fetch shape (fixed github API URL, not request-derived -> held INCONCLUSIVE); self-updater command surface is hardened or non-reachable. NO exploitable vuln, ZERO false CONFIRMED on real secure code. Known follow-up: child_process signature misses destructured spawn( call sites. Evidence under realworld/etherpad/. Lab tally unchanged 36C/30R/25I over 91.",
+    "round29: closed the destructured-spawn( false-negative (bare exec/spawn/fork call sites now matched in files importing child_process/cross-spawn, with a (?<![\\w.]) guard vs regex .exec( and the import-line exclusion kept). Juice Shop BYTE-IDENTICAL (verify_harness --deep). Etherpad re-scan 1->9 shapes (8 git spawn + 1 fetch), ALL INCONCLUSIVE, 0 CONFIRMED. Triage: the newly-visible git commands are the self-updater's shell-free spawn('git',[...]) with an isValidTag-validated, non-request-controlled tag (state.latest.tag from GitHub releases) behind admin+CSRF -- not a vuln. Command surface now actually exercised; still zero false positives on real secure code. Lab tally unchanged 36C/30R/25I over 91.",
+    "round30: SECOND real-world target Directus (commit 4856582, api/ server tree, security.md+bug-bounty). Generic scan -> 8 shapes (5 ssrf fetch + 2 yaml dos + 1 nosqli), ALL INCONCLUSIVE, 0 CONFIRMED. Triage: fetches are fixed Anthropic-SDK/telemetry endpoints (not request URLs); yaml.load on bundled seed/config (safe-by-default js-yaml v4); the nosqli is a false shape (licenseManager.update, not a DB query). No vuln; 0 false positives on different signatures than Etherpad. Recorded 2 tool limits (mongo_query_with_req over-match on non-datastore receivers; server_fetch arg-shape over-match on fixed-url wrappers). Real-world evidence now n=2, both clean. Lab tally unchanged 36C/30R/25I; verify_harness --deep 22/22. Evidence: realworld/directus/."
+  ],
+  "verdict_tally_before_this_round": {
+    "CONFIRMED": 36,
+    "REFUTED": 30,
+    "INCONCLUSIVE": 25,
+    "total": 91
+  },
+  "verdict_tally_after_this_round": {
+    "CONFIRMED": 36,
+    "REFUTED": 30,
+    "INCONCLUSIVE": 25,
+    "total": 91,
+    "note": "UNCHANGED (36C/30R/25I). Round 30 added a SECOND real-world target (Directus) -> 8 shapes, ALL held INCONCLUSIVE, 0 CONFIRMED, 0 false positives, exercising fetch/yaml/query signatures Etherpad didn't. Real-world evidence is now n=2, both clean/held. Real-world targets stay OUT of this lab tally (realworld/). Juice Shop byte-identical; per_lab numbers below unchanged and verify_harness-asserted.",
+    "per_lab_coverage": {
+      "juice-shop": {
+        "confirmed": 23,
+        "known": 116,
+        "known_source": "data/static/challenges.yml"
+      },
+      "vampi": {
+        "confirmed": 4,
+        "known": 7,
+        "known_source": "VAmPI README list"
+      },
+      "dvga": {
+        "confirmed": 2,
+        "known": 21,
+        "known_source": "DVGA README Scenarios (5 DoS held)"
+      },
+      "pixi": {
+        "confirmed": 4,
+        "known": 10,
+        "known_source": "source-enumerated (no in-repo registry)"
+      },
+      "nodegoat": {
+        "confirmed": 3,
+        "known": 10,
+        "known_source": "OWASP Top 10 tutorial a1..a10"
+      },
+      "all_labs": {
+        "confirmed": 36,
+        "known": 164,
+        "coverage_pct": 21
+      }
+    }
+  },
+  "stage1_generator": {
+    "path_in_tarball": "sinkaudit-stage1/",
+    "name": "sinkaudit",
+    "engine": "ast-flow-1",
+    "version": "5.x (tree-sitter rewrite)",
+    "run_command": "python3 sinkaudit-stage1/sinkaudit.py juice-shop/frontend/src -o out",
+    "emits": [
+      "candidates.jsonl",
+      "touchpoints.linked.json",
+      "findings.jsonl",
+      "summary.txt",
+      "index.txt",
+      "..."
+    ],
+    "deps": "tree-sitter, tree-sitter-typescript (install-time only; analysis is offline). setup.sh installs them.",
+    "deterministic": "candidate IDs are content-hash based; re-scanning the same source reproduces the identical 34 IDs (verified by diff each round).",
+    "note": "This is the UPSTREAM candidate generator. It was omitted from the round 2-4 tarballs, which is what confused a fresh session; shipped from round 5 on."
+  },
+  "stage1b_generator": {
+    "path_in_tarball": "sinkaudit-stage1b/",
+    "name": "sinkaudit_serverside",
+    "engine": "serverside-flow-1",
+    "version": "1.0",
+    "run_command": "python3 sinkaudit-stage1b/sinkaudit_serverside.py juice-shop -o candidates/juice-shop-serverside",
+    "emits": [
+      "candidates.jsonl",
+      "touchpoints.linked.json"
+    ],
+    "classes": [
+      "server_injection",
+      "prototype_pollution",
+      "dom_clobbering"
+    ],
+    "deterministic": "content-hash IDs (sha1 of class|file|line|code), prefix S_/P_/C_; re-scan reproduces identical IDs.",
+    "note": "Round-10 SECOND upstream generator for the classes the frontend DOM-taint engine (ast-flow-1) cannot emit. Static, read-only, asserts NO verdicts -- the confirmer reaches them. Pattern-based for this target; a general server-tier taint engine would slot in behind the same contract."
+  },
+  "target": {
+    "app": "OWASP Juice Shop",
+    "version": "20.2.0",
+    "path_in_tarball": "juice-shop/",
+    "run_command": "node build/app  (serves on :3000)",
+    "built_artifacts_included": [
+      "juice-shop/build/",
+      "juice-shop/frontend/dist/"
+    ],
+    "node_modules_included": false,
+    "node_modules_reason": "856MB combined (root+frontend); not deterministic cargo, the LOCKFILES are -- npm install reproduces them exactly. setup.sh does this.",
+    "build_caveats": [
+      "sqlite3 NATIVE addon (round 7): `npm install --ignore-scripts` does NOT build node_sqlite3.node, so a fresh install cannot boot the server ('Cannot find module .../sqlite3/build/Release/node_sqlite3.node'). setup.sh now runs `npm rebuild sqlite3` (conditional on the binary missing) which fetches the prebuilt from github release-assets or compiles via node-gyp. ALWAYS needed after a fresh install in this harness.",
+      "lsof dependency removed from the reset's kill path (round 7): target.py::_kill used lsof only; on a host without lsof the per-candidate reset silently killed nothing and every candidate degraded to reset_failed. _kill now tries lsof -> ss -> fuser -> a pure-/proc scan; setup.sh also installs lsof when it can. Either layer alone is sufficient; both are shipped.",
+      "Angular CLI Node-version gate lowered 22.22.3 -> 22.22.0 (patch-level only) -- frontend/node_modules/@angular/cli/src/utilities/node-version.js; must be RE-APPLIED after a fresh npm install in frontend/, see setup.sh",
+      "VT323 font self-hosted: juice-shop/frontend/src/assets/public/fonts/VT323-Regular.ttf + @font-face in styles.scss, Google Fonts <link> removed from index.html -- build and running app need ZERO network access to fonts.googleapis.com/fonts.gstatic.com. Default Angular production optimization restored (no longer disabling font inlining).",
+      "Cypress binary download skipped (CYPRESS_INSTALL_BINARY=0) -- test-only dependency, irrelevant to the confirmation harness"
+    ]
+  },
+  "environment_this_round_was_built_in": {
+    "node": "v22.23.5",
+    "npm": "10.9.9",
+    "python": "3.13.18",
+    "playwright": "sync API; chromium pre-provisioned at /opt/pw-browsers (PLAYWRIGHT_BROWSERS_PATH). This host had ONLY chromium provisioned (firefox/webkit executables absent), so BrowserOracle.available_engines() == ['chromium'] and --engines auto ran chromium-only -- the honest-degradation path round 8/9 guarantee reproduces identical verdicts on.",
+    "sandbox_note": "Fresh round-24 host. npm registry reachable; juice-shop root deps (1315 pkgs, 56s) and frontend deps reinstalled from lockfiles, sqlite3 native addon rebuilt, Angular node-version gate no-op (Node already >= 22.22.3). Juice Shop booted on :3000 first try (~2s). lsof present; ss absent; fuser present -- reset used lsof.",
+    "verified_this_round": "Directus api/ generic scan -> 8 held INCONCLUSIVE shapes (5 ssrf + 2 yaml + 1 nosqli-false-shape), 0 CONFIRMED, 0 false positives. No lab-tally change (36C/30R/25I); Juice Shop byte-identical (verify_harness --deep 22/22). Real-world evidence n=2 (Etherpad + Directus), both clean.",
+    "stage1_deps": "tree-sitter + tree-sitter-typescript installed this round (for CHECK 6 --deep); analysis stays offline.",
+    "node_for_targets": "Node 24.22.3 installed via nvm (NVM_DIR=/opt/nvm) for Etherpad 3.x, which needs Node>=24; the Python harness and Juice Shop (Node 22) are unaffected."
+  },
+  "sinkconfirm_tool": {
+    "path_in_tarball": "sinkconfirm/",
+    "version": "0.1.0",
+    "entry_point": "python3 -m sinkconfirm --candidates <candidates.jsonl> --juice-shop <juice-shop dir> --target http://localhost:3000 --isolate --reset-between -o results.jsonl",
+    "new_this_round": [
+      "strategies_serverside.py: confirmation strategies for the 3 new classes (server_injection/prototype_pollution/dom_clobbering), same four-label contract. SQLi/UNION/SSTI/NoSQL CONFIRMED via HTTP observation; captcha-eval + prototype-pollution + dom-clobbering REFUTED with positive evidence; b2bOrder vm held INCONCLUSIVE (DoS). contract.py: SUPPORTED_ENGINE += serverside-flow-1, + vuln_class accessor. strategies.py: DISPATCH += 3 kinds. No change to existing frontend strategies/oracle/contract/reset; selftest 15/15.",
+      "setup.sh: now provisions ALL THREE Playwright engines (`playwright install chromium firefox webkit` + `playwright install-deps webkit`, best-effort) and prints which actually launch, so the confirmation MATRIX reproduces under --engines auto. The printed run command uses --engines auto. No code change to the tool itself -- the matrix machinery (observe_matrix/available_engines/engines_confirmed) already existed; round 9 is the first real firefox+webkit run and it confirmed all 9 CONFIRMEDs on all three engines.",
+      "sample_results/: canonical results.jsonl promoted to the 3-engine run; the chromium-only baseline preserved as sample_results/results.chromium-only.jsonl (identical verdicts)."
+    ],
+    "added_prior_round_(round_8)": [
+      "setup.sh: the launch step's kill-the-:3000-listener used `lsof -i:3000` ONLY -- the same single-tool dependency round 7 removed from target.py::_kill, one layer up. Replaced with a _listeners_3000 shell function mirroring target.py's chain (lsof -> ss -> fuser -> a pure-/proc scan via python3, always present). setup.sh's launch can no longer silently fail to free the port on a host without lsof."
+    ],
+    "added_prior_round_(round_7)": [
+      "target.py: _listening_pids() + _proc_listening_pids() -- find the pid LISTENING on the target port via lsof -> ss -> fuser -> a pure-/proc scan (no external tool required). _kill() now uses them instead of lsof-only, so the per-candidate reset can never silently no-op on a host that lacks lsof.",
+      "setup.sh: `npm rebuild sqlite3` (build the native addon that --ignore-scripts skips) + `apt-get install -y lsof` when missing."
+    ],
+    "added_prior_round_(round_4)": [
+      "strategies.py::_scoreboard_description_proof() -- the score-board write-path search: reads datacreator.ts/server.ts/challengeUtils.ts for positive origin+deny+no-write evidence, and live-probes every challenge write verb (incl. as admin) to make the refutation OBSERVED",
+      "runtime.py ApiClient: added put()/patch()/delete() helpers (needed to probe the denied write verbs)"
+    ],
+    "added_prior_round_(round_3)": [
+      "sinkconfirm/fuzz_sanitizelegacy.py -- generate_candidates()/probe_batch()/run_campaign(): the data-export bypass-fuzzing campaign (136 candidates, 17 technique families, real-node-regex triage)",
+      "strategies.py::_dataexport_write_then_read() rewritten to run the campaign and, if nothing executes, return REFUTED with the structural soundness argument (_SANITIZE_LEGACY_SOUNDNESS_ARGUMENT) instead of the prior INCONCLUSIVE"
+    ],
+    "added_prior_round_(round_2)": [
+      "sinkconfirm/target.py -- reset_target(): kill-by-listening-pid, delete juiceshop.sqlite(+sidecars), relaunch, poll for health (DB-backed readiness, not just the static root page)",
+      "cli.py: --reset-between (default ON for live runs)/--no-reset-between, --reset-timeout; reset runs in the PARENT before each candidate (works under --isolate too); reset outcome stamped into that candidate's provenance.reset for auditability"
+    ],
+    "new_this_round_(round_24)": "verify_harness.py lives at the TARBALL ROOT (not inside sinkconfirm/): offline handoff-integrity verifier. Run `python3 verify_harness.py` from the extracted root; exit 0 iff the frozen artifacts are mutually consistent. See REPORT_ROUND24.md.",
+    "new_this_round_(round_25)": "verify_harness.py CHECK 6 (--deep): regenerates the Stage-1 candidates from source and asserts they match the frozen candidates.jsonl (ids + full records). Needs tree-sitter (sinkaudit-stage1/requirements.txt) + the juice-shop source; skips honestly otherwise. Run `python3 verify_harness.py --deep`. See REPORT_ROUND25.md.",
+    "new_this_round_(round_26)": "_confirm_nosql_where_showreviews prover in strategies_serverside.py (promotes the showProductReviews $where discovered sink to CONFIRMED via a read-only exfiltration differential; DoS path left unconfirmed). New selftest check: promoted $where provers never CONFIRM offline. See REPORT_ROUND26.md.",
+    "new_this_round_(round_27)": "_confirm_forged_jwt_none prover in strategies_serverside.py (promotes the forged-JWT discovered sink to CONFIRMED via a live alg:none forgery accepted at an isAuthorized()-gated endpoint; read-only). Selftest trap now covers forged-JWT too. See REPORT_ROUND27.md.",
+    "new_this_round_(round_28)": "sinkaudit-stage1b --generic: signature-driven discovery over an arbitrary Node tree (not just juice-shop). Import/re-export lines no longer mis-flagged as sinks. First real-world target Etherpad evaluated under realworld/etherpad/ (no vuln; 0 false positives). See REPORT_ROUND28.md.",
+    "new_this_round_(round_29)": "child_process_exec signature now matches destructured/bare call sites (spawn(, exec(, fork(, *Sync() in files importing child_process/cross-spawn, guarded against regex .exec( methods. Re-ran Etherpad (realworld/etherpad/): 9 shapes, all held INCONCLUSIVE, 0 CONFIRMED. See REPORT_ROUND29.md.",
+    "new_this_round_(round_30)": "Second real-world target evaluated under realworld/directus/ (Directus api/): 8 shapes, all held INCONCLUSIVE, 0 CONFIRMED. No tool code changed this round; two signature-precision limitations recorded for a future round. See REPORT_ROUND30.md."
+  },
+  "known_open_gaps": [
+    "No per-candidate verdict gap remains on the 34-candidate frontend corpus (round 4) or the 10-candidate server-side/PP/clobbering corpus (round 10). The gaps below are about generality and additional classes, not undecided candidates.",
+    "CLOSED in round 9: multi-engine confirmation. All 9 frontend CONFIRMEDs reproduced on chromium+firefox+webkit; setup.sh installs all three and --engines auto runs the matrix.",
+    "ADDRESSED in round 10: server-side injection, prototype pollution, DOM clobbering now have a generator (sinkaudit-stage1b/, engine serverside-flow-1) + confirmer strategies. 4 CONFIRMED / 5 REFUTED / 1 INCONCLUSIVE.",
+    "REMAINING: the Stage-1-B generator is pattern-based for THIS target, not a general server-tier taint engine; and it does not yet cover XXE, SSRF, or the insecure-deserialization DoS family. DoS-class sinks (vm, yaml-bomb, XXE-DoS) stay INCONCLUSIVE in a shared harness by policy until run on an isolated instance with a CPU/memory watchdog."
+  ],
+  "serverside_corpus_round10": {
+    "generator": "sinkaudit-stage1b/ (engine serverside-flow-1)",
+    "candidates_frozen": "candidates/juice-shop-serverside/candidates.jsonl (43: 19 curated + 24 discovered)",
+    "results_frozen": "sinkconfirm/sample_results/results.serverside.jsonl",
+    "tally": {
+      "CONFIRMED": 12,
+      "REFUTED": 5,
+      "INCONCLUSIVE": 26,
+      "total_curated": 19,
+      "discovered_total": 24,
+      "discovered_promoted_confirmed": 1,
+      "discovered_inconclusive": 23,
+      "total": 43
+    },
+    "discovery_engine": "SIGNATURES registry + scan_discovered() in sinkaudit-stage1b; signature scan over routes/+lib/+models/, training/build dirs excluded. Discovered sinks held STRONG_STATIC INCONCLUSIVE until a dedicated prover is written; confirm_discovered_sink PROMOTES a shape to an observed verdict when it has a prover (first: track-order $where NoSQL exfiltration). Datastore discoveries carry an ownership-scope triage (owner_scoped/request_selector/where_injection).",
+    "dos_sinks_held": [
+      "S_be430f6a b2bOrder vm (rceChallenge)",
+      "S_217cada2 yaml.load bomb (yamlBombChallenge)",
+      "S_0a207493 XML entity expansion (xxeDosChallenge)"
+    ],
+    "dos_policy": "reachable, not detonated -- STRONG_STATIC, never 'safe'. Confirming sends a resource-exhaustion payload (deliberate outage), authorized only on an isolated instance the tester owns; the confirmer sends no DoS payload.",
+    "confirmed": [
+      "S_f6840171 SQLi login bypass (admin JWT)",
+      "S_c2f982eb UNION SQLi (sentinel + exfil creds)",
+      "S_98058794 SSTI (#{73*1009}=73657)",
+      "S_0493220d NoSQL {$ne:-1} multi-update (modified=29)",
+      "S_cbfc8c8d XXE file disclosure (/etc/passwd via /file-upload)",
+      "S_2a2b6d03 SSRF (server fetches internal /rest/admin/application-version, body exfiltrated)",
+      "B_30418413 IDOR (fresh user reads baskets 1-3 via GET /rest/basket/:id, no owner check)",
+      "A_6a5b5bdc Broken auth: weak admin credential admin123",
+      "A_fe103a33 Broken auth: change password with no current-password check",
+      "A_a16592ff Broken auth: forged JWT (HS256 signed with the RSA public key, RS256->HS256)",
+      "R_c3242b6e Open redirect (302 to attacker.example via substring-allowlist bypass)"
+    ],
+    "note": "All CONFIRMEDs are HTTP/server-tier observations, so they are browser-engine independent (no matrix applies). All REFUTEDs carry positive evidence; the single INCONCLUSIVE is a reachable DoS sink withheld by policy, explicitly not 'safe'."
+  },
+  "how_to_continue": "See HANDOFF.md at the tarball root. It is the first thing a new session should read.",
+  "_round23_stage_reached": "FIFTH TARGET: NodeGoat (OWASP Top 10 for Node.js, Express + MongoDB) + PER-LAB COVERAGE TABLE. NodeGoat is the lab's 2nd NoSQL target; reused the round-22 Pixi MongoDB lifecycle + mongorestore --drop reset (own mongod on 127.0.0.1:27018; vendored mongod binaries reused, not re-downloaded). Cloned OWASP/NodeGoat@c5cb68a, patched driver 2.x->3.7, npm install (393 pkgs), seeded via the app's own artifacts/db-reset.js, golden mongodump, node server.js on :4000. New wrinkle: session-cookie web app with CSRF (csurf) -> confirmer carries a cookie jar + lifts _csrf per form; self-bootstrapping. 3 CONFIRMED observed, reset between each, all re-validate: (1) SERVER-SIDE JS INJECTION -> RCE [NEW class] via eval(req.body.preTax) in contributions.js:32, proven inside the route's isNaN/<=30 guard with a single-cell oracle (require('fs').readFileSync('/etc/hostname').length + 2*7 stored == server's own host_len+14; parseInt could never yield it); (2) NoSQL injection via allocations-dao $where string (threshold=0' || '1'=='1 -> all users' rows); (3) IDOR via GET /allocations/:userId using path userId not session. NodeGoat A5/A9 (misconfig, vulnerable deps) left in backlog (no single server-observable PoC). ALSO added a PER-LAB COVERAGE TABLE to scoreboard.py (KNOWN_VULNS registry + coverage section): confirmed (observed) vs each app's OWN documented vuln count with cited denominators -- Juice Shop 21/116 (challenges.yml), VAmPI 4/7 (README), DVGA 2/21 (README Scenarios; 5 DoS held not detonated), Pixi 4/10 (source-enumerated, no in-repo registry), NodeGoat 3/10 (OWASP Top 10 tutorial). All labs 34/164 = 21%. The harness is a targeted confirmer not an exhaustive scanner, so confirmed<known is the backlog by design. scoreboard now 6 corpora / 5 target apps. Grand total 34 CONFIRMED / 30 REFUTED / 27 INCONCLUSIVE over 91 candidates. Earlier verdicts untouched. PRIOR (round 22): fourth target Pixi (first NoSQL).",
+  "_round24_stage_reached": "ROUND 24 -- VERIFICATION + HANDOFF-INTEGRITY GATE (no new verdicts; the tally is unchanged and PROVEN, not merely restated). Stood the whole harness up from the round-23 tarball on a fresh host (Node v22.23.5, Python 3.13.18, chromium-only -- firefox/webkit not provisioned, so the tool degraded honestly to chromium via --engines auto, exactly as round 8 documented). Full end-to-end regression, both Juice Shop corpora, --isolate --reset-between: frontend 34 -> 9 CONFIRMED / 25 REFUTED, per-id verdict+strength diff vs the frozen chromium-only baseline == NONE; server-side 43 -> 12 CONFIRMED / 5 REFUTED / 26 INCONCLUSIVE, per-id diff vs the frozen baseline == NONE; 77/77 resets ok, 0 reset_failed / 0 strategy error. Live self-attack suite 17/17. All 91 frozen records across 6 corpora re-validate under the ConfirmResult contract. NEW DELIVERABLE: verify_harness.py at the tarball root -- an offline, one-command handoff-integrity gate that mechanizes the cross-session trust checks every new session otherwise re-derives by hand: (1) CONTRACT every frozen verdict re-validates (no-false-CONFIRMED/REFUTED invariants); (2) TALLY the summed results tally AND each per-lab confirmed count equal MANIFEST's declared numbers; (3) SCOREBOARD scoreboard.py regenerates CONSOLIDATED_SCOREBOARD.md byte-identical; (4) BIJECTION every verdict maps to a real candidate and vice versa (no orphan verdict, no dropped candidate) for the two corpora that ship candidates.jsonl; (5) SELFTEST the dependency-free offline self-attack checks pass. 20/20 checks green on this tarball. PROVEN to have teeth by 3 fault-injection tests (illegal verdict flip -> CHECK 1+cascade; MANIFEST tally lie -> only CHECK 2; dropped candidate -> only CHECK 4; each exits 1; restore -> 0). It reuses scoreboard.py's CORPORA + KNOWN_VULNS as the single source of truth so it can never drift from the real corpus list. setup.sh now runs it as a final NON-FATAL gate. Grand total unchanged: 34 CONFIRMED / 30 REFUTED / 27 INCONCLUSIVE over 91 candidates, 6 corpora / 5 target apps. PRIOR (round 23): fifth target NodeGoat + per-lab coverage table.",
+  "_round25_stage_reached": "ROUND 25 -- CANDIDATE-REGENERATION DETERMINISM, mechanized (no new verdicts; tally unchanged & still proven). The handoff has always claimed the Stage-1 content-hash candidate IDs are stable -- that regenerating candidates from source reproduces the frozen set 'byte-identical, verified each round' -- but that was a manual, uncommitted check. Round 25 proves it and mechanizes it. Installed the Stage-1 deps (tree-sitter + tree-sitter-typescript) and re-ran BOTH generators against the source tree: frontend (sinkaudit-stage1/sinkaudit.py on juice-shop/frontend/src, engine ast-flow-1) -> 34 candidates; server-side (sinkaudit-stage1b/sinkaudit_serverside.py on juice-shop, engine serverside-flow-1) -> 43 candidates. Both reproduce the frozen candidates.jsonl with IDENTICAL id-sets AND FULL-RECORD equality (every field, not just the id) -- 0 differences. NEW: verify_harness.py gained CHECK 6 (opt-in via --deep): it regenerates each corpus into a temp dir and asserts id-set + full-record equality vs the frozen candidates; it SKIPS honestly (not a failure) when tree-sitter or the juice-shop source is absent, since it is a deep check needing the generator deps. 22/22 green with --deep on this host; 20/20 + 1 skip where the source is absent. PROVEN to have teeth: tampering one frozen candidate record makes CHECK 6 FAIL naming the exact id (exit 1); restoring returns to green. GENERATORS table added to verify_harness.py as the single source of truth for which generators are determinism-checked. Grand total unchanged: 34 CONFIRMED / 30 REFUTED / 27 INCONCLUSIVE over 91 candidates, 6 corpora / 5 target apps. PRIOR (round 24): verify_harness.py handoff-integrity gate (checks 1-5).",
+  "_round26_stage_reached": "ROUND 26 -- NEW CONFIRMED VULN (tally changes): promoted a discovered NoSQL $where sink to a live CONFIRMED finding. The server-side scanner had long surfaced routes/showProductReviews.ts:36 -- `db.reviewsCollection.find({ $where: 'this.product == ' + id })` with id from req.params -- as an INCONCLUSIVE 'discovered mongo_where shape' (triage: where_injection, 'HIGH signal; needs a live injection prover'). Round 26 wrote that prover (_confirm_nosql_where_showreviews), mirroring the existing track-order $where prover: it drives a benign single-product lookup vs an always-true injection ('1 || 1==1') and confirms ONLY on a read-only exfiltration differential. Observed live: benign GET /rest/products/1/reviews = 2 rows, injected = 29 rows (all products) -- CONFIRMED with OBSERVED evidence, nothing modified. The SAME sink's DoS/sleep() path is DELIBERATELY left unconfirmed (the harness never detonates a denial-of-service to prove a point); the live selftest's 'DoS never CONFIRMED' check still passes. Exactly one verdict changed (X_f5ee0688 INCONCLUSIVE -> CONFIRMED); the other 42 server-side verdicts are byte-identical. Added a selftest trap (now 18 live / 10 offline, up from 17/9): the promoted $where provers must never CONFIRM without a live differential (offline -> held INCONCLUSIVE). Baseline patched surgically (verdict-bearing fields only; canonical 3-engine provenance preserved, since server-side confirmation is engine-independent). Scoreboard regenerated. NEW GRAND TOTAL: 35 CONFIRMED / 30 REFUTED / 26 INCONCLUSIVE over 91 candidates, 6 corpora / 5 apps; Juice Shop 22/116. verify_harness.py --deep still 22/22. PRIOR (round 25): candidate-regeneration determinism (--deep).",
+  "_round27_stage_reached": "ROUND 27 -- SECOND NEW CONFIRMED VULN (tally changes again): promoted the discovered forged-JWT sink to a live CONFIRMED auth bypass. Also an important HONESTY FINDING: investigated the remaining ~16 mongo_query_with_req 'discovered shapes' and confirmed most are FALSE SHAPES -- wallet/payment/address/basketItems/etc. are Sequelize SQL models (Model.findOne({where:{...}})), NOT MongoDB, so they are correctly LEFT HELD as INCONCLUSIVE, never force-confirmed as NoSQLi. Only reviews and orders are Mongo-backed (marsdb) and those $where sinks were already confirmed (rounds <=26). So the round picked the one remaining genuinely-confirmable, non-destructive candidate: lib/insecurity.ts:55 `expressJwt({ secret: publicKey })` / `jws.verify(token, publicKey)` with NO algorithm allowlist (express-jwt@0.1.3). The prover (_confirm_forged_jwt_none) forges an unsigned alg:none token asserting admin and drives the isAuthorized()-gated GET /api/Users; CONFIRM only on a decisive differential: no-token=401 AND garbage-token=401 BUT forged-token=200 returning user records. Observed live exactly that (401/401/200). Read-only PoC; nothing modified. Exactly one verdict changed (X_f19c0c31 INCONCLUSIVE -> CONFIRMED); other 42 server-side verdicts byte-identical. Baseline patched surgically (canonical 3-engine provenance preserved; server-side is engine-independent). Selftest trap generalized to cover all promoted provers ($where NoSQL + forged alg:none JWT): offline they must never CONFIRM (18 live / 10 offline). Fixed a scoreboard labeling bug (poc type containing 'auth_bypass' mis-mapped to SQLi; renamed to forged_jwt_alg_none so _klass labels it 'Broken authentication (forged JWT)'). NEW GRAND TOTAL: 36 CONFIRMED / 30 REFUTED / 25 INCONCLUSIVE over 91 candidates; Juice Shop 23/116. verify_harness.py --deep 22/22. PRIOR (round 26): NoSQL $where confirm.",
+  "_round28_stage_reached": "ROUND 28 -- GENERALIZED the server-side analyzer + FIRST REAL-WORLD TARGET (Etherpad). No change to the canonical lab tally (still 36C/30R/25I over 91; Etherpad is kept OUT of it on purpose -- it is a real-world probe, not a planted-vuln lab). Two things: (1) sinkaudit-stage1b was hard-coded to Juice Shop (a routes/ gate + _SCAN_DIRS=[routes,lib,models]); added --generic mode that skips the curated Juice-Shop probes and runs the SIGNATURES discovery over an arbitrary Node tree, with excludes for deps/VCS/build/tests/CLI-tooling(bin)/frontend(ui,admin,static). Also fixed a precision bug: import and re-export lines (e.g. `import {spawn} from 'node:child_process'`) were being flagged as sinks; a sink is a call site, not a declaration, so those are now skipped. Juice Shop candidate output is BYTE-IDENTICAL after both changes (verified; verify_harness --deep CHECK 6). (2) Ran it against Etherpad 3.3.22 (commit 9f78b1e, Node 24 via nvm). Generic scan -> after excludes+import-fix, ONE server-side call-site shape: a server_fetch (SSRF shape) in updater/VersionChecker.ts whose URL is a FIXED github API template (repo from config, not request) -> not SSRF; the confirmer held it INCONCLUSIVE 'discovered ssrf sink shape'. The real command-exec surface (self-updater spawn) is either not matched by the current signature (destructured spawn( is a known false-negative) or, where request-reachable (updateActions.ts), hardened (admin auth + CSRF + validated git tags + release signature verification). RESULT: no exploitable vuln, and crucially NO false CONFIRMED on real secure code -- the result worth having. Evidence + repro under realworld/etherpad/. verify_harness.py --deep still 22/22. PRIOR (round 27): forged-JWT confirm.",
+  "_round29_stage_reached": "ROUND 29 -- closed the destructured-spawn false-negative + re-ran Etherpad with the command surface now fully exercised. Lab tally UNCHANGED (36C/30R/25I over 91; Etherpad stays out of it). Round 28 found the child_process_exec signature matched qualified calls (child_process.exec(, cp.spawn(, *Sync() but NOT a destructured `spawn(`/`exec(` call site, so Etherpad's real git commands were a false-negative. Fix: in a file that imports child_process/cross-spawn, bare call sites of exec/execSync/execFile*/spawn*/fork are now matched, with a (?<![\\w.]) guard so regex `.exec(` methods are NOT matched, and the import-line exclusion still applies. Juice Shop output BYTE-IDENTICAL (it has no child_process in routes/lib/models, so nothing changes; verified + verify_harness --deep CHECK 6). Etherpad re-scan: 1 -> 9 discovered shapes (8 child_process git commands + 1 server_fetch). ALL 9 held INCONCLUSIVE by the confirmer -- 0 CONFIRMED, 0 false positives. Manual triage of the newly-visible git spawn sites: they are the self-updater's `spawn('git', [...])` (shell-free arg arrays). The tag-bearing ones (ls-remote/show <tag>) are defended on three axes: the tag is state.latest.tag from the configured repo's GitHub releases API (NOT request-controlled), it is isValidTag-validated (rejects leading '-' option-injection + metacharacters) before use, and the endpoint is admin+CSRF gated. Not a vuln. This makes the Etherpad result far stronger than r28 (the command surface is now actually exercised, not a blind spot) while STILL producing zero false CONFIRMED. Evidence refreshed under realworld/etherpad/. Residual: aliased spawn imports (crossSpawn/realSpawn) still missed -- minor follow-up. verify_harness --deep 22/22. PRIOR (round 28): generalized the analyzer (--generic) + first real-world target."
+}

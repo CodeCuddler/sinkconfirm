@@ -1,0 +1,20 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Stage-1 dependencies
+        run: pip install -r sinkaudit-stage1/requirements.txt pytest
+      - name: Stage-1 unit tests
+        run: cd sinkaudit-stage1 && python -m pytest -q
+      - name: Verify frozen results (offline integrity checks)
+        run: python verify_harness.py

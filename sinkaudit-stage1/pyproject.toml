@@ -1,0 +1,21 @@
+[project]
+name = "sinkaudit"
+version = "5.0"
+description = "Offline, flow-sensitive source-to-sink taint auditor for JS/TS/HTML"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "tree-sitter>=0.23,<1.0",
+    "tree-sitter-typescript>=0.23,<1.0",
+]
+
+[project.scripts]
+sinkaudit = "sinkaudit.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["sinkaudit"]

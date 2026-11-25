@@ -1,0 +1,20 @@
+CROSSREF v5.2 (engine ast-flow-1)   scan 61812efcec4a   report 7b4e77c32996   view: lane=app tiers=P1
+A = src: 305 code sources -> 305 units | 320 non-code files skipped   [probe.txt]
+--------------------------------------------------------------------------------------------
+lane            P1   P2    P3    P4   P5    inputs  reach a sink
+*app             1    1    14    16    0       306             2
+ third-party     0    0     2     0    0         4             0
+P1 input->critical/high sink, unguarded | P2 input->sink, weak/lower-impact | P3/P4 no known input | P5 guarded
+============================================================================================
+A_S_cb1e0cc1  P1  UNSANITIZED  bypassSecurityTrust*() [high, high conf]  x1  (app)
+   input this.route.snapshot.queryParams.q (url) @ app/search-result/search-result.component.ts:137:30
+   A_F_cc95cb50  app/search-result/search-result.component.ts:144:26  this.searchValue = this.sanitizer.bypassSecurityTrustHtml(queryParam) // vuln-co  <- queryParam
+--------------------------------------------------------------------------------------------
+USER INPUTS REACHING THE SHOWN VIEW (1)
+   A_I_36feae57  P1  url:this.route.snapshot.queryParams.q  app/search-result/search-result.component.ts:137:30  -> 1 finding(s)
+--------------------------------------------------------------------------------------------
+HIDDEN but kept in index.txt: 33   (shown 1 + hidden 33 = 34 findings)
+   app          P2 1 | P3 14 | P4 16    -> --query DIR --lane app --prio N
+   third-party  P3 2    -> --query DIR --lane third-party --prio N
+drill down: --query DIR --id <set|finding|input id>      widen: --tier 2 | --lane third-party | --lane all
+Engine ast-flow-1: flow-sensitive intra-proc + summary inter-proc. A tier is a triage order, not a verdict. Verify each hit.

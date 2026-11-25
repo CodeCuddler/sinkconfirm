@@ -1,0 +1,6558 @@
+[
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/address.service.ts",
+    "id": "T_33cdda21",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/address.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Addresss'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Addresss",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Addresss'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/basket.service.ts",
+    "id": "T_39f7ac64",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/basket.service.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/BasketItems'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/BasketItems",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/BasketItems'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/payment.service.ts",
+    "id": "T_da081ec1",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/payment.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Cards'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Cards",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Cards'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/challenge.service.ts",
+    "id": "T_30c91bcc",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 20,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/challenge.service.ts",
+        "line": 20,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Challenges'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Challenges",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Challenges'",
+    "unit": ""
+  },
+  {
+    "col": 30,
+    "count": 1,
+    "file": "hacking-instructor/helpers/helpers.ts",
+    "id": "T_bed69419",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 19,
+    "may_feed_candidates": [
+      "A_F_36113505"
+    ],
+    "occurrences": [
+      {
+        "col": 30,
+        "file": "hacking-instructor/helpers/helpers.ts",
+        "line": 19,
+        "side": "A",
+        "snippet": "const res = await fetch('/api/Challenges/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Challenges/",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const res = await fetch('/api/Challenges/')",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/keys.service.ts",
+    "id": "T_bd534f23",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 34,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/keys.service.ts",
+        "line": 34,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/api/Challenges/?key=nftMintChallenge').pipe(",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Challenges/?key=nftMintChallenge",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/api/Challenges/?key=nftMintChallenge').pipe(",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/complaint.service.ts",
+    "id": "T_96b07aa7",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/complaint.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Complaints'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Complaints",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Complaints'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/delivery.service.ts",
+    "id": "T_6d8358d1",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 29,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/delivery.service.ts",
+        "line": 29,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Deliverys'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Deliverys",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Deliverys'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/feedback.service.ts",
+    "id": "T_2841f905",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/feedback.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Feedbacks'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Feedbacks",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Feedbacks'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/hint.service.ts",
+    "id": "T_cf63b3c1",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 20,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/hint.service.ts",
+        "line": 20,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Hints'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Hints",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Hints'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/product.service.ts",
+    "id": "T_f1c94a00",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/product.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Products'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Products",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Products'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/quantity.service.ts",
+    "id": "T_bf53798c",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/quantity.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Quantitys'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Quantitys",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Quantitys'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/recycle.service.ts",
+    "id": "T_b64d0a22",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/recycle.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Recycles'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Recycles",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Recycles'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/security-answer.service.ts",
+    "id": "T_ef597ab7",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/security-answer.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/SecurityAnswers'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/SecurityAnswers",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/SecurityAnswers'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/security-question.service.ts",
+    "id": "T_d9dbd8df",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/security-question.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/SecurityQuestions'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/SecurityQuestions",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/SecurityQuestions'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/user.service.ts",
+    "id": "T_062ad600",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 26,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/user.service.ts",
+        "line": 26,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/api/Users'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/api/Users",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/api/Users'",
+    "unit": ""
+  },
+  {
+    "col": 51,
+    "count": 6,
+    "file": "app/basket/basket.component.spec.ts",
+    "id": "T_f31ad521",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 131,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 51,
+        "file": "app/basket/basket.component.spec.ts",
+        "line": 131,
+        "side": "A",
+        "snippet": "expect(navSpy).toHaveBeenCalledWith(['/login'], { queryParams: { redirectUrl: '/basket' } })",
+        "unit": ""
+      },
+      {
+        "col": 64,
+        "file": "app/basket/basket.component.ts",
+        "line": 33,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/login'], {",
+        "unit": ""
+      },
+      {
+        "col": 66,
+        "file": "app/oauth/oauth.component.ts",
+        "line": 41,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/login']))",
+        "unit": ""
+      },
+      {
+        "col": 66,
+        "file": "app/oauth/oauth.component.ts",
+        "line": 59,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/login']))",
+        "unit": ""
+      },
+      {
+        "col": 39,
+        "file": "app/register/register.component.spec.ts",
+        "line": 161,
+        "side": "A",
+        "snippet": "expect(location.path()).toBe('/login')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/login",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "expect(navSpy).toHaveBeenCalledWith(['/login'], { queryParams: { redirectUrl: '/basket' } })",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 2,
+    "file": "app/Services/administration.service.ts",
+    "id": "T_a48d2ac0",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/administration.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/admin'",
+        "unit": ""
+      },
+      {
+        "col": 46,
+        "file": "app/Services/configuration.service.ts",
+        "line": 114,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/admin'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/admin",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/rest/admin'",
+    "unit": ""
+  },
+  {
+    "col": 34,
+    "count": 2,
+    "file": "hacking-instructor/helpers/helpers.ts",
+    "id": "T_b89d8ef6",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 42,
+    "may_feed_candidates": [
+      "A_F_36113505"
+    ],
+    "occurrences": [
+      {
+        "col": 34,
+        "file": "hacking-instructor/helpers/helpers.ts",
+        "line": 42,
+        "side": "A",
+        "snippet": "const res = await fetch('/rest/admin/application-configuration')",
+        "unit": ""
+      },
+      {
+        "col": 32,
+        "file": "hacking-instructor/helpers/helpers.ts",
+        "line": 149,
+        "side": "A",
+        "snippet": "const res = await fetch('/rest/admin/application-configuration')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/admin/application-configuration",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const res = await fetch('/rest/admin/application-configuration')",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/captcha.service.ts",
+    "id": "T_136065e4",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/captcha.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/captcha'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/captcha",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/rest/captcha'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/chat.service.ts",
+    "id": "T_d4f2f92f",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 29,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/chat.service.ts",
+        "line": 29,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/chat'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/chat",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/rest/chat'",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/challenge.service.ts",
+    "id": "T_03526244",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 31,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/challenge.service.ts",
+        "line": 31,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/continue-code').pipe(map((response: any) => response.continueCod",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/continue-code",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/continue-code').pipe(map((response: any) => response.continueCod",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/challenge.service.ts",
+    "id": "T_a5f99926",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 35,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/challenge.service.ts",
+        "line": 35,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/continue-code-findIt').pipe(map((response: any) => response.cont",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/continue-code-findIt",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/continue-code-findIt').pipe(map((response: any) => response.cont",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/challenge.service.ts",
+    "id": "T_13d0e13f",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 47,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/challenge.service.ts",
+        "line": 47,
+        "side": "A",
+        "snippet": "return this.http.put(this.hostServer + '/rest/continue-code-findIt/apply/' + continueCode, {}).pipe(map((respo",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/continue-code-findIt/apply/",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.put(this.hostServer + '/rest/continue-code-findIt/apply/' + continueCode, {}).pipe(map((respo",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/challenge.service.ts",
+    "id": "T_1b7ba810",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 39,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/challenge.service.ts",
+        "line": 39,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/continue-code-fixIt').pipe(map((response: any) => response.conti",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/continue-code-fixIt",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/continue-code-fixIt').pipe(map((response: any) => response.conti",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/challenge.service.ts",
+    "id": "T_bf4c1206",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 51,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/challenge.service.ts",
+        "line": 51,
+        "side": "A",
+        "snippet": "return this.http.put(this.hostServer + '/rest/continue-code-fixIt/apply/' + continueCode, {}).pipe(map((respon",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/continue-code-fixIt/apply/",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.put(this.hostServer + '/rest/continue-code-fixIt/apply/' + continueCode, {}).pipe(map((respon",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/challenge.service.ts",
+    "id": "T_6a7623c5",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 43,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/challenge.service.ts",
+        "line": 43,
+        "side": "A",
+        "snippet": "return this.http.put(this.hostServer + '/rest/continue-code/apply/' + continueCode, {}).pipe(map((response: an",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/continue-code/apply/",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.put(this.hostServer + '/rest/continue-code/apply/' + continueCode, {}).pipe(map((response: an",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/country-mapping.service.ts",
+    "id": "T_ffe55b1c",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 20,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/country-mapping.service.ts",
+        "line": 20,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/country-mapping').pipe(catchError((err) => { throw err }))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/country-mapping",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/country-mapping').pipe(catchError((err) => { throw err }))",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 2,
+    "file": "app/Services/user.service.ts",
+    "id": "T_27c3c539",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 76,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/user.service.ts",
+        "line": 76,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/deluxe-membership').pipe(map((response: any) => response.data), ",
+        "unit": ""
+      },
+      {
+        "col": 46,
+        "file": "app/Services/user.service.ts",
+        "line": 80,
+        "side": "A",
+        "snippet": "return this.http.post(this.hostServer + '/rest/deluxe-membership', { paymentMode, paymentId }).pipe(map((respo",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/deluxe-membership",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/deluxe-membership').pipe(map((response: any) => response.data), ",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/image-captcha.service.ts",
+    "id": "T_c5b276a1",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 20,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/image-captcha.service.ts",
+        "line": 20,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/image-captcha/').pipe(catchError((err) => { throw err }))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/image-captcha/",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/image-captcha/').pipe(catchError((err) => { throw err }))",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/photo-wall.service.ts",
+    "id": "T_55f67f3a",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/photo-wall.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/memories'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/memories",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/rest/memories'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/order-history.service.ts",
+    "id": "T_53310b85",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/order-history.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/order-history'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/order-history",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/rest/order-history'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/product-review.service.ts",
+    "id": "T_0fcb56c0",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/product-review.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/products'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/products",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/rest/products'",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/challenge.service.ts",
+    "id": "T_9bfd6b11",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 27,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/challenge.service.ts",
+        "line": 27,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/repeat-notification', { params: { challenge: challengeName }, re",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/repeat-notification",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/repeat-notification', { params: { challenge: challengeName }, re",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/user.service.ts",
+    "id": "T_745b284e",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 72,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/user.service.ts",
+        "line": 72,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/saveLoginIp').pipe(map((response: any) => response), catchError(",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/saveLoginIp",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/saveLoginIp').pipe(map((response: any) => response), catchError(",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/track-order.service.ts",
+    "id": "T_7774754a",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/track-order.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/track-order'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/track-order",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/rest/track-order'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/data-subject.service.ts",
+    "id": "T_d24524b3",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 19,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/data-subject.service.ts",
+        "line": 19,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/user'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/user",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/rest/user'",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/user.service.ts",
+    "id": "T_cbc36436",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 29,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/user.service.ts",
+        "line": 29,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/user/authentication-details/', { params }).pipe(map((response: a",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/user/authentication-details/",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/user/authentication-details/', { params }).pipe(map((response: a",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/user.service.ts",
+    "id": "T_41a5fbe1",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 54,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/user.service.ts",
+        "line": 54,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/user/change-password?current=' + passwords.current + '&new=' +",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/user/change-password?current=",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/user/change-password?current=' + passwords.current + '&new=' +",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/user.service.ts",
+    "id": "T_445eb1d8",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 46,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/user.service.ts",
+        "line": 46,
+        "side": "A",
+        "snippet": "return this.http.post(this.hostServer + '/rest/user/login', params).pipe(map((response: any) => response.authe",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/user/login",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.post(this.hostServer + '/rest/user/login', params).pipe(map((response: any) => response.authe",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/user.service.ts",
+    "id": "T_050fe1ba",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 59,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/user.service.ts",
+        "line": 59,
+        "side": "A",
+        "snippet": "return this.http.post(this.hostServer + '/rest/user/reset-password', params).pipe(map((response: any) => respo",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/user/reset-password",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.post(this.hostServer + '/rest/user/reset-password', params).pipe(map((response: any) => respo",
+    "unit": ""
+  },
+  {
+    "col": 45,
+    "count": 1,
+    "file": "app/Services/user.service.ts",
+    "id": "T_9fb4e971",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 64,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 45,
+        "file": "app/Services/user.service.ts",
+        "line": 64,
+        "side": "A",
+        "snippet": "return this.http.get(this.hostServer + '/rest/user/whoami' + queryParam).pipe(map((response: any) => response.",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/user/whoami",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.hostServer + '/rest/user/whoami' + queryParam).pipe(map((response: any) => response.",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/wallet.service.ts",
+    "id": "T_60564eaf",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/wallet.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/wallet/balance'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/wallet/balance",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/rest/wallet/balance'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/keys.service.ts",
+    "id": "T_614d5fb5",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 13,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/keys.service.ts",
+        "line": 13,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/rest/web3'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/rest/web3",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/rest/web3'",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/address.service.spec.ts",
+    "id": "T_c5c61fed",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 31,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/address.service.spec.ts",
+        "line": 31,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Addresss')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/address.service.spec.ts",
+        "line": 108,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Addresss')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Addresss",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Addresss')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/address.service.spec.ts",
+    "id": "T_02504fa8",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 57,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/address.service.spec.ts",
+        "line": 57,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Addresss/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Addresss/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Addresss/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 4,
+    "file": "app/Services/address.service.spec.ts",
+    "id": "T_a986cf11",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 44,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/address.service.spec.ts",
+        "line": 44,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Addresss/1')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/address.service.spec.ts",
+        "line": 70,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Addresss/1')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/address.service.spec.ts",
+        "line": 83,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Addresss/1')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/address.service.spec.ts",
+        "line": 96,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Addresss/1')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Addresss/1",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Addresss/1')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 3,
+    "file": "app/Services/basket.service.spec.ts",
+    "id": "T_3da5c7de",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 58,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 58,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/BasketItems/')",
+        "unit": ""
+      },
+      {
+        "col": 45,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 226,
+        "side": "A",
+        "snippet": "const postReq = httpMock.expectOne('http://localhost:3000/api/BasketItems/')",
+        "unit": ""
+      },
+      {
+        "col": 45,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 335,
+        "side": "A",
+        "snippet": "const postReq = httpMock.expectOne('http://localhost:3000/api/BasketItems/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/BasketItems/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/BasketItems/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 3,
+    "file": "app/Services/basket.service.spec.ts",
+    "id": "T_9f491ef2",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 45,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 45,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/BasketItems/1')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 71,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/BasketItems/1')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 84,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/BasketItems/1')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/BasketItems/1",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/BasketItems/1')",
+    "unit": ""
+  },
+  {
+    "col": 44,
+    "count": 1,
+    "file": "app/Services/basket.service.spec.ts",
+    "id": "T_b4e3f443",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 221,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 44,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 221,
+        "side": "A",
+        "snippet": "const putReq = httpMock.expectOne('http://localhost:3000/api/BasketItems/100')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/BasketItems/100",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const putReq = httpMock.expectOne('http://localhost:3000/api/BasketItems/100')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/payment.service.spec.ts",
+    "id": "T_d4a271c3",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 31,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/payment.service.spec.ts",
+        "line": 31,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Cards')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/payment.service.spec.ts",
+        "line": 83,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Cards')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Cards",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Cards')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/payment.service.spec.ts",
+    "id": "T_bdedc801",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 57,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/payment.service.spec.ts",
+        "line": 57,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Cards/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/payment.service.spec.ts",
+        "line": 96,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Cards/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Cards/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Cards/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/payment.service.spec.ts",
+    "id": "T_94f53534",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 44,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/payment.service.spec.ts",
+        "line": 44,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Cards/1')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/payment.service.spec.ts",
+        "line": 70,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Cards/1')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Cards/1",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Cards/1')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/challenge.service.spec.ts",
+    "id": "T_018ee650",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 33,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 33,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Challenges/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 153,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Challenges/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Challenges/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Challenges/')",
+    "unit": ""
+  },
+  {
+    "col": 37,
+    "count": 2,
+    "file": "app/Services/keys.service.spec.ts",
+    "id": "T_33d10666",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 57,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 57,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Challenges/?key=nftMintChallenge')",
+        "unit": ""
+      },
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 111,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Challenges/?key=nftMintChallenge')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Challenges/?key=nftMintChallenge",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Challenges/?key=nftMintChallenge')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/complaint.service.spec.ts",
+    "id": "T_cefdedbd",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/complaint.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Complaints/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/complaint.service.spec.ts",
+        "line": 46,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Complaints/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Complaints/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Complaints/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/delivery.service.spec.ts",
+    "id": "T_f82046ad",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 31,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/delivery.service.spec.ts",
+        "line": 31,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Deliverys')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/delivery.service.spec.ts",
+        "line": 57,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Deliverys')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Deliverys",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Deliverys')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/delivery.service.spec.ts",
+    "id": "T_d3127186",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 44,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/delivery.service.spec.ts",
+        "line": 44,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Deliverys/1')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/delivery.service.spec.ts",
+        "line": 69,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Deliverys/1')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Deliverys/1",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Deliverys/1')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 4,
+    "file": "app/Services/feedback.service.spec.ts",
+    "id": "T_01bcc5c3",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/feedback.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Feedbacks/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/feedback.service.spec.ts",
+        "line": 59,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Feedbacks/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/feedback.service.spec.ts",
+        "line": 73,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Feedbacks/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/feedback.service.spec.ts",
+        "line": 85,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Feedbacks/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Feedbacks/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Feedbacks/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/feedback.service.spec.ts",
+    "id": "T_1463abb6",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 46,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/feedback.service.spec.ts",
+        "line": 46,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Feedbacks/1')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/feedback.service.spec.ts",
+        "line": 97,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Feedbacks/1')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Feedbacks/1",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Feedbacks/1')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/hints.service.spec.ts",
+    "id": "T_69655915",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/hints.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Hints/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/hints.service.spec.ts",
+        "line": 60,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Hints/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Hints/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Hints/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/hints.service.spec.ts",
+    "id": "T_0f5e931a",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 46,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/hints.service.spec.ts",
+        "line": 46,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Hints/42')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/hints.service.spec.ts",
+        "line": 73,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Hints/42')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Hints/42",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Hints/42')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/product.service.spec.ts",
+    "id": "T_a676863f",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 45,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/product.service.spec.ts",
+        "line": 45,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Products/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Products/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Products/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/product.service.spec.ts",
+    "id": "T_e959b74d",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 59,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/product.service.spec.ts",
+        "line": 59,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Products/1?d=' + encodeURIComponent(new Date().toDat",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/product.service.spec.ts",
+        "line": 85,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Products/1?d=' + encodeURIComponent(new Date().toDat",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Products/1?d=",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Products/1?d=' + encodeURIComponent(new Date().toDat",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/quantity.service.spec.ts",
+    "id": "T_77ca706b",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/quantity.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Quantitys/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/quantity.service.spec.ts",
+        "line": 60,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Quantitys/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Quantitys/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Quantitys/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/quantity.service.spec.ts",
+    "id": "T_647bde91",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 46,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/quantity.service.spec.ts",
+        "line": 46,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Quantitys/42')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Quantitys/42",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Quantitys/42')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/quantity.service.spec.ts",
+    "id": "T_476a85c0",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 72,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/quantity.service.spec.ts",
+        "line": 72,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Quantitys/7')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Quantitys/7",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Quantitys/7')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 3,
+    "file": "app/Services/recycle.service.spec.ts",
+    "id": "T_60827e00",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/recycle.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Recycles/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/recycle.service.spec.ts",
+        "line": 46,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Recycles/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/recycle.service.spec.ts",
+        "line": 60,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Recycles/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Recycles/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Recycles/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/security-answer.service.spec.ts",
+    "id": "T_e16af071",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/security-answer.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/SecurityAnswers/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/security-answer.service.spec.ts",
+        "line": 46,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/SecurityAnswers/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/SecurityAnswers/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/SecurityAnswers/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/security-question.service.spec.ts",
+    "id": "T_09d60e91",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/security-question.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/SecurityQuestions/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/SecurityQuestions/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/SecurityQuestions/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_8161cc81",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 64,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 64,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Users/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Users/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Users/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_01d38f92",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 49,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 49,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Users/1')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/api/Users/1",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/api/Users/1')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/two-factor-auth-service.spec.ts",
+    "id": "T_ac94504d",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 80,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/two-factor-auth-service.spec.ts",
+        "line": 80,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/disable')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/two-factor-auth-service.spec.ts",
+        "line": 135,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/disable')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/2fa/disable",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/disable')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/two-factor-auth-service.spec.ts",
+    "id": "T_542ab975",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 64,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/two-factor-auth-service.spec.ts",
+        "line": 64,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/setup')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/two-factor-auth-service.spec.ts",
+        "line": 122,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/setup')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/2fa/setup",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/setup')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/two-factor-auth-service.spec.ts",
+    "id": "T_cd1acf4d",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 48,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/two-factor-auth-service.spec.ts",
+        "line": 48,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/status')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/two-factor-auth-service.spec.ts",
+        "line": 109,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/status')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/2fa/status",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/status')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/two-factor-auth-service.spec.ts",
+    "id": "T_621af741",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/two-factor-auth-service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/verify')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/two-factor-auth-service.spec.ts",
+        "line": 96,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/verify')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/2fa/verify",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/2fa/verify')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/configuration.service.spec.ts",
+    "id": "T_f90aa180",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/configuration.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/admin/application-configuration')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/configuration.service.spec.ts",
+        "line": 53,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/admin/application-configuration')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/admin/application-configuration",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/admin/application-configuration')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/administration.service.spec.ts",
+    "id": "T_082522f2",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/administration.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/admin/application-version')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/administration.service.spec.ts",
+        "line": 46,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/admin/application-version')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/admin/application-version",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/admin/application-version')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/basket.service.spec.ts",
+    "id": "T_28c6e408",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/basket/1')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/basket/1",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/basket/1')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/basket.service.spec.ts",
+    "id": "T_69405941",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 97,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 97,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/basket/1/checkout')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/basket/1/checkout",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/basket/1/checkout')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/basket.service.spec.ts",
+    "id": "T_c58c90c7",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 110,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 110,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/basket/1/coupon/1234567890')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/basket/1/coupon/1234567890",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/basket/1/coupon/1234567890')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 3,
+    "file": "app/Services/basket.service.spec.ts",
+    "id": "T_38acf2e1",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 127,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 127,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/basket/42')",
+        "unit": ""
+      },
+      {
+        "col": 45,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 212,
+        "side": "A",
+        "snippet": "const findReq = httpMock.expectOne('http://localhost:3000/rest/basket/42')",
+        "unit": ""
+      },
+      {
+        "col": 45,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 332,
+        "side": "A",
+        "snippet": "const findReq = httpMock.expectOne('http://localhost:3000/rest/basket/42')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/basket/42",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/basket/42')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/basket.service.spec.ts",
+    "id": "T_5b790cf0",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 152,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/basket.service.spec.ts",
+        "line": 152,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/basket/99')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/basket/99",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/basket/99')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/captcha.service.spec.ts",
+    "id": "T_f8e2a1eb",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/captcha.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/captcha/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/captcha.service.spec.ts",
+        "line": 45,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/captcha/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/captcha/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/captcha/')",
+    "unit": ""
+  },
+  {
+    "col": 37,
+    "count": 4,
+    "file": "app/Services/chat.service.spec.ts",
+    "id": "T_de08b1cb",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 46,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 37,
+        "file": "app/Services/chat.service.spec.ts",
+        "line": 46,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/chat')",
+        "unit": ""
+      },
+      {
+        "col": 37,
+        "file": "app/Services/chat.service.spec.ts",
+        "line": 83,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/chat')",
+        "unit": ""
+      },
+      {
+        "col": 37,
+        "file": "app/Services/chat.service.spec.ts",
+        "line": 110,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/chat')",
+        "unit": ""
+      },
+      {
+        "col": 37,
+        "file": "app/Services/chat.service.spec.ts",
+        "line": 135,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/chat')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/chat",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/chat')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/challenge.service.spec.ts",
+    "id": "T_fff5af3e",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 48,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 48,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 166,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/continue-code",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/challenge.service.spec.ts",
+    "id": "T_786880f9",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 78,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 78,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-findIt')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 179,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-findIt')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/continue-code-findIt",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-findIt')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/challenge.service.spec.ts",
+    "id": "T_fc971023",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 93,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 93,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-findIt/apply/CODE')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 218,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-findIt/apply/CODE')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/continue-code-findIt/apply/CODE",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-findIt/apply/CODE')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/challenge.service.spec.ts",
+    "id": "T_68251f78",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 108,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 108,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-fixIt')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 192,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-fixIt')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/continue-code-fixIt",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-fixIt')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/challenge.service.spec.ts",
+    "id": "T_f6094b6c",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 123,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 123,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-fixIt/apply/CODE')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 231,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-fixIt/apply/CODE')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/continue-code-fixIt/apply/CODE",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code-fixIt/apply/CODE')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/challenge.service.spec.ts",
+    "id": "T_62252015",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 63,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 63,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code/apply/CODE')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 205,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code/apply/CODE')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/continue-code/apply/CODE",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/continue-code/apply/CODE')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/country-mapping.service.spec.ts",
+    "id": "T_416d05cb",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 33,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/country-mapping.service.spec.ts",
+        "line": 33,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/country-mapping')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/country-mapping.service.spec.ts",
+        "line": 49,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/country-mapping')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/country-mapping",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/country-mapping')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_db8a863c",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 157,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 157,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/deluxe-membership')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 170,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/deluxe-membership')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/deluxe-membership",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/deluxe-membership')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/image-captcha.service.spec.ts",
+    "id": "T_d99124a7",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 31,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/image-captcha.service.spec.ts",
+        "line": 31,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/image-captcha/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/image-captcha.service.spec.ts",
+        "line": 44,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/image-captcha/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/image-captcha/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/image-captcha/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/languages.service.spec.ts",
+    "id": "T_6cd48458",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 30,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/languages.service.spec.ts",
+        "line": 30,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/languages')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/languages.service.spec.ts",
+        "line": 45,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/languages')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/languages",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/languages')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/photo-wall.service.spec.ts",
+    "id": "T_2327b090",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 44,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/photo-wall.service.spec.ts",
+        "line": 44,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/memories')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/photo-wall.service.spec.ts",
+        "line": 70,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/memories')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/memories",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/memories')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/photo-wall.service.spec.ts",
+    "id": "T_d27d73af",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 31,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/photo-wall.service.spec.ts",
+        "line": 31,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/memories/')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/photo-wall.service.spec.ts",
+        "line": 57,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/memories/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/memories/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/memories/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/order-history.service.spec.ts",
+    "id": "T_691438bb",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 31,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/order-history.service.spec.ts",
+        "line": 31,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/order-history')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/order-history.service.spec.ts",
+        "line": 70,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/order-history')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/order-history",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/order-history')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/order-history.service.spec.ts",
+    "id": "T_8306f52a",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 57,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/order-history.service.spec.ts",
+        "line": 57,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/order-history/1/delivery-status')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/order-history.service.spec.ts",
+        "line": 96,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/order-history/1/delivery-status')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/order-history/1/delivery-status",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/order-history/1/delivery-status')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/order-history.service.spec.ts",
+    "id": "T_712e2101",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 44,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/order-history.service.spec.ts",
+        "line": 44,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/order-history/orders')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/order-history.service.spec.ts",
+        "line": 83,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/order-history/orders')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/order-history/orders",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/order-history/orders')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 4,
+    "file": "app/Services/product-review.service.spec.ts",
+    "id": "T_23eb929e",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/product-review.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/42/reviews')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/product-review.service.spec.ts",
+        "line": 45,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/42/reviews')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/product-review.service.spec.ts",
+        "line": 76,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/42/reviews')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/product-review.service.spec.ts",
+        "line": 89,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/42/reviews')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/products/42/reviews",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/42/reviews')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/product-review.service.spec.ts",
+    "id": "T_28798a40",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 62,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/product-review.service.spec.ts",
+        "line": 62,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/reviews')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/product-review.service.spec.ts",
+        "line": 105,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/reviews')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/products/reviews",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/reviews')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/product.service.spec.ts",
+    "id": "T_f1111563",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/product.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/search?q=1')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/product.service.spec.ts",
+        "line": 72,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/search?q=1')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/products/search?q=1",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/products/search?q=1')",
+    "unit": ""
+  },
+  {
+    "col": 60,
+    "count": 2,
+    "file": "app/Services/challenge.service.spec.ts",
+    "id": "T_865544a4",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 138,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 60,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 138,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne(req => req.url === 'http://localhost:3000/rest/repeat-notification')",
+        "unit": ""
+      },
+      {
+        "col": 56,
+        "file": "app/Services/challenge.service.spec.ts",
+        "line": 244,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne(r => r.url === 'http://localhost:3000/rest/repeat-notification')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/repeat-notification",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne(req => req.url === 'http://localhost:3000/rest/repeat-notification')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_25b5d29b",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 199,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 199,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/saveLoginIp')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/saveLoginIp",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/saveLoginIp')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/track-order.service.spec.ts",
+    "id": "T_bbe56c1a",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 32,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/track-order.service.spec.ts",
+        "line": 32,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/track-order/5267-f9cd5882f54c75a3')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/track-order/5267-f9cd5882f54c75a3",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/track-order/5267-f9cd5882f54c75a3')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/track-order.service.spec.ts",
+    "id": "T_02ca8269",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 45,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/track-order.service.spec.ts",
+        "line": 45,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/track-order/5267-invalid')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/track-order/5267-invalid",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/track-order/5267-invalid')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_f3498ba7",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 33,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 33,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/authentication-details/')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/user/authentication-details/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/authentication-details/')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_db81db3e",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 96,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 96,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/change-password?current=foo&new=bar&repeat=bar",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/user/change-password?current=foo&new=bar&repeat=bar",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/change-password?current=foo&new=bar&repeat=bar",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/data-subject.service.spec.ts",
+    "id": "T_588b1a0d",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 45,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/data-subject.service.spec.ts",
+        "line": 45,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/data-export')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/data-subject.service.spec.ts",
+        "line": 71,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/data-export')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/user/data-export",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/data-export')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/data-subject.service.spec.ts",
+    "id": "T_41f08008",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 31,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/data-subject.service.spec.ts",
+        "line": 31,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/erasure-request')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/data-subject.service.spec.ts",
+        "line": 59,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/erasure-request')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/user/erasure-request",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/erasure-request')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_9e63adab",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 80,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 80,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/login')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 214,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/login')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/user/login",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/login')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_ea2a238d",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 142,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 142,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/reset-password')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/user/reset-password",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/reset-password')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/security-question.service.spec.ts",
+    "id": "T_7216e822",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 61,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/security-question.service.spec.ts",
+        "line": 61,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/security-question?email=e@x.ample')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/user/security-question?email=e@x.ample",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/security-question?email=e@x.ample')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/security-question.service.spec.ts",
+    "id": "T_e22bdcc2",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 47,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/security-question.service.spec.ts",
+        "line": 47,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/security-question?email=x@y.z')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/user/security-question?email=x@y.z",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/security-question?email=x@y.z')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_c8ca6883",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 111,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 111,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/whoami')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 227,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/whoami')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/user/whoami",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/whoami')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_701e5eb9",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 126,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 126,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/whoami?fields=id,email')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/user/whoami?fields=id,email",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/user/whoami?fields=id,email')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 4,
+    "file": "app/Services/wallet.service.spec.ts",
+    "id": "T_7e956a31",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 31,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/wallet.service.spec.ts",
+        "line": 31,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/wallet/balance')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/wallet.service.spec.ts",
+        "line": 44,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/wallet/balance')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/wallet.service.spec.ts",
+        "line": 57,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/wallet/balance')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/wallet.service.spec.ts",
+        "line": 69,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/wallet/balance')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/wallet/balance",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/wallet/balance')",
+    "unit": ""
+  },
+  {
+    "col": 37,
+    "count": 2,
+    "file": "app/Services/keys.service.spec.ts",
+    "id": "T_f2e5f03b",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 48,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 48,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/nftMintListen')",
+        "unit": ""
+      },
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 103,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/nftMintListen')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/web3/nftMintListen",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/nftMintListen')",
+    "unit": ""
+  },
+  {
+    "col": 37,
+    "count": 2,
+    "file": "app/Services/keys.service.spec.ts",
+    "id": "T_fd3c6740",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 39,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 39,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/nftUnlocked')",
+        "unit": ""
+      },
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 95,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/nftUnlocked')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/web3/nftUnlocked",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/nftUnlocked')",
+    "unit": ""
+  },
+  {
+    "col": 37,
+    "count": 2,
+    "file": "app/Services/keys.service.spec.ts",
+    "id": "T_c820f6f4",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 66,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 66,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/submitKey')",
+        "unit": ""
+      },
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 119,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/submitKey')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/web3/submitKey",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/submitKey')",
+    "unit": ""
+  },
+  {
+    "col": 37,
+    "count": 2,
+    "file": "app/Services/keys.service.spec.ts",
+    "id": "T_9319f67f",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 86,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 86,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/walletExploitAddress')",
+        "unit": ""
+      },
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 135,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/walletExploitAddress')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/web3/walletExploitAddress",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/walletExploitAddress')",
+    "unit": ""
+  },
+  {
+    "col": 37,
+    "count": 2,
+    "file": "app/Services/keys.service.spec.ts",
+    "id": "T_d7eec7ac",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 76,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 76,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/walletNFTVerify')",
+        "unit": ""
+      },
+      {
+        "col": 37,
+        "file": "app/Services/keys.service.spec.ts",
+        "line": 127,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/walletNFTVerify')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/rest/web3/walletNFTVerify",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/rest/web3/walletNFTVerify')",
+    "unit": ""
+  },
+  {
+    "col": 27,
+    "count": 1,
+    "file": "app/login/login.component.ts",
+    "id": "T_42e11e9f",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 31,
+    "may_feed_candidates": [
+      "A_F_cb6b6ae4"
+    ],
+    "occurrences": [
+      {
+        "col": 27,
+        "file": "app/login/login.component.ts",
+        "line": 31,
+        "side": "A",
+        "snippet": "const oauthProviderUrl = 'https://accounts.google.com/o/oauth2/v2/auth'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://accounts.google.com/o/oauth2/v2/auth",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const oauthProviderUrl = 'https://accounts.google.com/o/oauth2/v2/auth'",
+    "unit": ""
+  },
+  {
+    "col": 24,
+    "count": 3,
+    "file": "app/faucet/faucet.component.ts",
+    "id": "T_5ee03557",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 188,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 24,
+        "file": "app/faucet/faucet.component.ts",
+        "line": 188,
+        "side": "A",
+        "snippet": "rpcUrls: ['https://ethereum-sepolia.blockpi.network/v1/rpc/public'],",
+        "unit": ""
+      },
+      {
+        "col": 24,
+        "file": "app/wallet-web3/wallet-web3.component.ts",
+        "line": 153,
+        "side": "A",
+        "snippet": "rpcUrls: ['https://ethereum-sepolia.blockpi.network/v1/rpc/public'],",
+        "unit": ""
+      },
+      {
+        "col": 24,
+        "file": "app/web3-sandbox/web3-sandbox.component.ts",
+        "line": 317,
+        "side": "A",
+        "snippet": "rpcUrls: ['https://ethereum-sepolia.blockpi.network/v1/rpc/public'],",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://ethereum-sepolia.blockpi.network/v1/rpc/public",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "rpcUrls: ['https://ethereum-sepolia.blockpi.network/v1/rpc/public'],",
+    "unit": ""
+  },
+  {
+    "col": 27,
+    "count": 1,
+    "file": "app/Services/user.service.ts",
+    "id": "T_8b11435f",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 68,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 27,
+        "file": "app/Services/user.service.ts",
+        "line": 68,
+        "side": "A",
+        "snippet": "return this.http.get('https://www.googleapis.com/oauth2/v1/userinfo?alt=json&access_token=' + accessToken)",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://www.googleapis.com/oauth2/v1/userinfo?alt=json&access_token=",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get('https://www.googleapis.com/oauth2/v1/userinfo?alt=json&access_token=' + accessToken)",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/user.service.spec.ts",
+    "id": "T_894e36d8",
+    "kind": "endpoint",
+    "lane": "app",
+    "line": 184,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/user.service.spec.ts",
+        "line": 184,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('https://www.googleapis.com/oauth2/v1/userinfo?alt=json&access_token=at')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://www.googleapis.com/oauth2/v1/userinfo?alt=json&access_token=at",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('https://www.googleapis.com/oauth2/v1/userinfo?alt=json&access_token=at')",
+    "unit": ""
+  },
+  {
+    "col": 51,
+    "count": 2,
+    "file": "app/login/login.component.spec.ts",
+    "id": "T_f5afb359",
+    "kind": "path",
+    "lane": "app",
+    "line": 326,
+    "may_feed_candidates": [
+      "A_F_cb6b6ae4"
+    ],
+    "occurrences": [
+      {
+        "col": 51,
+        "file": "app/login/login.component.spec.ts",
+        "line": 326,
+        "side": "A",
+        "snippet": "expect(navSpy).toHaveBeenCalledWith(['/2fa/enter'])",
+        "unit": ""
+      },
+      {
+        "col": 68,
+        "file": "app/login/login.component.ts",
+        "line": 122,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/2fa/enter']))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/2fa/enter",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "expect(navSpy).toHaveBeenCalledWith(['/2fa/enter'])",
+    "unit": ""
+  },
+  {
+    "col": 51,
+    "count": 2,
+    "file": "app/basket/basket.component.spec.ts",
+    "id": "T_bd43d11c",
+    "kind": "path",
+    "lane": "app",
+    "line": 140,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 51,
+        "file": "app/basket/basket.component.spec.ts",
+        "line": 140,
+        "side": "A",
+        "snippet": "expect(navSpy).toHaveBeenCalledWith(['/address/select'])",
+        "unit": ""
+      },
+      {
+        "col": 62,
+        "file": "app/basket/basket.component.ts",
+        "line": 41,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/address/select']))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/address/select",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "expect(navSpy).toHaveBeenCalledWith(['/address/select'])",
+    "unit": ""
+  },
+  {
+    "col": 74,
+    "count": 1,
+    "file": "app/Services/configuration.service.ts",
+    "id": "T_5b505f6f",
+    "kind": "path",
+    "lane": "app",
+    "line": 121,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 74,
+        "file": "app/Services/configuration.service.ts",
+        "line": 121,
+        "side": "A",
+        "snippet": "this.configObservable = this.http.get<ConfigResponse>(this.host + '/application-configuration').pipe(map((resp",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/application-configuration",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "this.configObservable = this.http.get<ConfigResponse>(this.host + '/application-configuration').pipe(map((resp",
+    "unit": ""
+  },
+  {
+    "col": 39,
+    "count": 1,
+    "file": "app/Services/administration.service.ts",
+    "id": "T_6715e922",
+    "kind": "path",
+    "lane": "app",
+    "line": 21,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 39,
+        "file": "app/Services/administration.service.ts",
+        "line": 21,
+        "side": "A",
+        "snippet": "return this.http.get(this.host + '/application-version').pipe(",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/application-version",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.host + '/application-version').pipe(",
+    "unit": ""
+  },
+  {
+    "col": 22,
+    "count": 1,
+    "file": "main.ts",
+    "id": "T_07758edc",
+    "kind": "path",
+    "lane": "app",
+    "line": 123,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 22,
+        "file": "main.ts",
+        "line": 123,
+        "side": "A",
+        "snippet": "prefix: '/assets/i18n/',",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/assets/i18n/",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "prefix: '/assets/i18n/',",
+    "unit": ""
+  },
+  {
+    "col": 51,
+    "count": 1,
+    "file": "assets/private/threejs-demo.html",
+    "id": "T_a949ac34",
+    "kind": "path",
+    "lane": "app",
+    "line": 115,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 51,
+        "file": "assets/private/threejs-demo.html",
+        "line": 115,
+        "side": "A",
+        "snippet": "var normalMap = THREE.ImageUtils.loadTexture(\"/assets/private/earth_normalmap_flat4k.avif\");",
+        "unit": "script#1"
+      }
+    ],
+    "origin": "app",
+    "path": "/assets/private/earth_normalmap_flat4k.avif",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "var normalMap = THREE.ImageUtils.loadTexture(\"/assets/private/earth_normalmap_flat4k.avif\");",
+    "unit": "script#1"
+  },
+  {
+    "col": 53,
+    "count": 1,
+    "file": "assets/private/threejs-demo.html",
+    "id": "T_f5100da9",
+    "kind": "path",
+    "lane": "app",
+    "line": 114,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 53,
+        "file": "assets/private/threejs-demo.html",
+        "line": 114,
+        "side": "A",
+        "snippet": "var specularMap = THREE.ImageUtils.loadTexture(\"/assets/private/earthspec4k.avif\");",
+        "unit": "script#1"
+      }
+    ],
+    "origin": "app",
+    "path": "/assets/private/earthspec4k.avif",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "var specularMap = THREE.ImageUtils.loadTexture(\"/assets/private/earthspec4k.avif\");",
+    "unit": "script#1"
+  },
+  {
+    "col": 54,
+    "count": 1,
+    "file": "assets/private/threejs-demo.html",
+    "id": "T_433930d9",
+    "kind": "path",
+    "lane": "app",
+    "line": 130,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 54,
+        "file": "assets/private/threejs-demo.html",
+        "line": 130,
+        "side": "A",
+        "snippet": "var cloudTexture = THREE.ImageUtils.loadTexture(\"/assets/private/fair_clouds_4k.avif\");",
+        "unit": "script#1"
+      }
+    ],
+    "origin": "app",
+    "path": "/assets/private/fair_clouds_4k.avif",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "var cloudTexture = THREE.ImageUtils.loadTexture(\"/assets/private/fair_clouds_4k.avif\");",
+    "unit": "script#1"
+  },
+  {
+    "col": 55,
+    "count": 1,
+    "file": "assets/private/threejs-demo.html",
+    "id": "T_1610833d",
+    "kind": "path",
+    "lane": "app",
+    "line": 113,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 55,
+        "file": "assets/private/threejs-demo.html",
+        "line": 113,
+        "side": "A",
+        "snippet": "var orangeTexture = THREE.ImageUtils.loadTexture(\"/assets/private/orangemap2k.avif\");",
+        "unit": "script#1"
+      }
+    ],
+    "origin": "app",
+    "path": "/assets/private/orangemap2k.avif",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "var orangeTexture = THREE.ImageUtils.loadTexture(\"/assets/private/orangemap2k.avif\");",
+    "unit": "script#1"
+  },
+  {
+    "col": 90,
+    "count": 1,
+    "file": "assets/private/threejs-demo.html",
+    "id": "T_8489e6c7",
+    "kind": "path",
+    "lane": "app",
+    "line": 89,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 90,
+        "file": "assets/private/threejs-demo.html",
+        "line": 89,
+        "side": "A",
+        "snippet": "var materialColor = new THREE.MeshBasicMaterial({ map: THREE.ImageUtils.loadTexture(\"/assets/private/starry_ba",
+        "unit": "script#1"
+      }
+    ],
+    "origin": "app",
+    "path": "/assets/private/starry_background.avif",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "var materialColor = new THREE.MeshBasicMaterial({ map: THREE.ImageUtils.loadTexture(\"/assets/private/starry_ba",
+    "unit": "script#1"
+  },
+  {
+    "col": 92,
+    "count": 2,
+    "file": "app/basket/basket.component.spec.ts",
+    "id": "T_439c95c2",
+    "kind": "path",
+    "lane": "app",
+    "line": 131,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 92,
+        "file": "app/basket/basket.component.spec.ts",
+        "line": 131,
+        "side": "A",
+        "snippet": "expect(navSpy).toHaveBeenCalledWith(['/login'], { queryParams: { redirectUrl: '/basket' } })",
+        "unit": ""
+      },
+      {
+        "col": 25,
+        "file": "app/basket/basket.component.ts",
+        "line": 35,
+        "side": "A",
+        "snippet": "redirectUrl: '/basket'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/basket",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "expect(navSpy).toHaveBeenCalledWith(['/login'], { queryParams: { redirectUrl: '/basket' } })",
+    "unit": ""
+  },
+  {
+    "col": 33,
+    "count": 2,
+    "file": "app/chatbot/chat-welcome-page/chat-welcome-page.component.ts",
+    "id": "T_7ba63156",
+    "kind": "path",
+    "lane": "app",
+    "line": 25,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 33,
+        "file": "app/chatbot/chat-welcome-page/chat-welcome-page.component.ts",
+        "line": 25,
+        "side": "A",
+        "snippet": "void this.router.navigate(['/chatbot/conversation', id], { queryParams: { initialMessage: message } })",
+        "unit": ""
+      },
+      {
+        "col": 33,
+        "file": "app/chatbot/chat-welcome-page/chat-welcome-page.component.ts",
+        "line": 29,
+        "side": "A",
+        "snippet": "void this.router.navigate(['/chatbot/conversation', id])",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/chatbot/conversation",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "void this.router.navigate(['/chatbot/conversation', id], { queryParams: { initialMessage: message } })",
+    "unit": ""
+  },
+  {
+    "col": 60,
+    "count": 2,
+    "file": "app/challenge-solved-notification/challenge-solved-notification.component.spec.ts",
+    "id": "T_b22485fb",
+    "kind": "path",
+    "lane": "app",
+    "line": 412,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 60,
+        "file": "app/challenge-solved-notification/challenge-solved-notification.component.spec.ts",
+        "line": 412,
+        "side": "A",
+        "snippet": "expect(router.navigate).toHaveBeenCalledWith(['/coding-challenge', 'key1'])",
+        "unit": ""
+      },
+      {
+        "col": 35,
+        "file": "app/challenge-solved-notification/challenge-solved-notification.component.ts",
+        "line": 168,
+        "side": "A",
+        "snippet": "void this.router.navigate(['/coding-challenge', challengeKey])",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/coding-challenge",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "expect(router.navigate).toHaveBeenCalledWith(['/coding-challenge', 'key1'])",
+    "unit": ""
+  },
+  {
+    "col": 40,
+    "count": 1,
+    "file": "app/Services/data-subject.service.ts",
+    "id": "T_38118be5",
+    "kind": "path",
+    "lane": "app",
+    "line": 27,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 40,
+        "file": "app/Services/data-subject.service.ts",
+        "line": 27,
+        "side": "A",
+        "snippet": "return this.http.post(this.host + '/data-export', params).pipe(catchError((err) => { throw err }))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/data-export",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.post(this.host + '/data-export', params).pipe(catchError((err) => { throw err }))",
+    "unit": ""
+  },
+  {
+    "col": 79,
+    "count": 4,
+    "file": "app/navbar/navbar.component.spec.ts",
+    "id": "T_76378040",
+    "kind": "path",
+    "lane": "app",
+    "line": 551,
+    "may_feed_candidates": [
+      "A_F_475f3ff6",
+      "A_F_76d2bdb1",
+      "A_F_7c9a6b2e",
+      "A_F_d11a14d4"
+    ],
+    "occurrences": [
+      {
+        "col": 79,
+        "file": "app/navbar/navbar.component.spec.ts",
+        "line": 551,
+        "side": "A",
+        "snippet": "expect(replaceSpy).toHaveBeenCalledWith(environment.hostServer + '/dataerasure')",
+        "unit": ""
+      },
+      {
+        "col": 55,
+        "file": "app/navbar/navbar.component.ts",
+        "line": 287,
+        "side": "A",
+        "snippet": "window.location.replace(environment.hostServer + '/dataerasure')",
+        "unit": ""
+      },
+      {
+        "col": 60,
+        "file": "app/sidenav/sidenav.component.spec.ts",
+        "line": 320,
+        "side": "A",
+        "snippet": "expect(replaceSpy.mock.calls[0][0]).toContain('/dataerasure')",
+        "unit": ""
+      },
+      {
+        "col": 55,
+        "file": "app/sidenav/sidenav.component.ts",
+        "line": 110,
+        "side": "A",
+        "snippet": "window.location.replace(environment.hostServer + '/dataerasure')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/dataerasure",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "expect(replaceSpy).toHaveBeenCalledWith(environment.hostServer + '/dataerasure')",
+    "unit": ""
+  },
+  {
+    "col": 62,
+    "count": 1,
+    "file": "app/address/address.component.ts",
+    "id": "T_60aad1e7",
+    "kind": "path",
+    "lane": "app",
+    "line": 85,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 62,
+        "file": "app/address/address.component.ts",
+        "line": 85,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/delivery-method']))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/delivery-method",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "this.ngZone.run(async () => await this.router.navigate(['/delivery-method']))",
+    "unit": ""
+  },
+  {
+    "col": 68,
+    "count": 1,
+    "file": "app/payment/payment.component.ts",
+    "id": "T_3900a0af",
+    "kind": "path",
+    "lane": "app",
+    "line": 235,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 68,
+        "file": "app/payment/payment.component.ts",
+        "line": 235,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/deluxe-membership']))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/deluxe-membership",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "this.ngZone.run(async () => await this.router.navigate(['/deluxe-membership']))",
+    "unit": ""
+  },
+  {
+    "col": 40,
+    "count": 1,
+    "file": "app/Services/data-subject.service.ts",
+    "id": "T_dde0bd30",
+    "kind": "path",
+    "lane": "app",
+    "line": 22,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 40,
+        "file": "app/Services/data-subject.service.ts",
+        "line": 22,
+        "side": "A",
+        "snippet": "return this.http.post(this.host + '/erasure-request', params).pipe(catchError((error: Error) => { throw error ",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/erasure-request",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.post(this.host + '/erasure-request', params).pipe(catchError((error: Error) => { throw error ",
+    "unit": ""
+  },
+  {
+    "col": 36,
+    "count": 1,
+    "file": "app/complaint/complaint.component.ts",
+    "id": "T_ba98733b",
+    "kind": "path",
+    "lane": "app",
+    "line": 44,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 36,
+        "file": "app/complaint/complaint.component.ts",
+        "line": 44,
+        "side": "A",
+        "snippet": "url: environment.hostServer + '/file-upload',",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/file-upload",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "url: environment.hostServer + '/file-upload',",
+    "unit": ""
+  },
+  {
+    "col": 39,
+    "count": 1,
+    "file": "app/Services/keys.service.ts",
+    "id": "T_3178455e",
+    "kind": "path",
+    "lane": "app",
+    "line": 25,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 39,
+        "file": "app/Services/keys.service.ts",
+        "line": 25,
+        "side": "A",
+        "snippet": "return this.http.get(this.host + '/nftMintListen').pipe(",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/nftMintListen",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.host + '/nftMintListen').pipe(",
+    "unit": ""
+  },
+  {
+    "col": 39,
+    "count": 1,
+    "file": "app/Services/keys.service.ts",
+    "id": "T_7267b9dd",
+    "kind": "path",
+    "lane": "app",
+    "line": 16,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 39,
+        "file": "app/Services/keys.service.ts",
+        "line": 16,
+        "side": "A",
+        "snippet": "return this.http.get(this.host + '/nftUnlocked').pipe(",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/nftUnlocked",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.host + '/nftUnlocked').pipe(",
+    "unit": ""
+  },
+  {
+    "col": 66,
+    "count": 1,
+    "file": "app/order-summary/order-summary.component.ts",
+    "id": "T_23ad39b6",
+    "kind": "path",
+    "lane": "app",
+    "line": 88,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 66,
+        "file": "app/order-summary/order-summary.component.ts",
+        "line": 88,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/order-completion', orderConfirmationId]))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/order-completion",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "this.ngZone.run(async () => await this.router.navigate(['/order-completion', orderConfirmationId]))",
+    "unit": ""
+  },
+  {
+    "col": 64,
+    "count": 1,
+    "file": "app/payment/payment.component.ts",
+    "id": "T_7e6a3da9",
+    "kind": "path",
+    "lane": "app",
+    "line": 249,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 64,
+        "file": "app/payment/payment.component.ts",
+        "line": 249,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/order-summary']))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/order-summary",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "this.ngZone.run(async () => await this.router.navigate(['/order-summary']))",
+    "unit": ""
+  },
+  {
+    "col": 39,
+    "count": 1,
+    "file": "app/Services/order-history.service.ts",
+    "id": "T_e5b74910",
+    "kind": "path",
+    "lane": "app",
+    "line": 25,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 39,
+        "file": "app/Services/order-history.service.ts",
+        "line": 25,
+        "side": "A",
+        "snippet": "return this.http.get(this.host + '/orders').pipe(map((response: any) => response.data), catchError((err) => { ",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/orders",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.get(this.host + '/orders').pipe(map((response: any) => response.data), catchError((err) => { ",
+    "unit": ""
+  },
+  {
+    "col": 62,
+    "count": 3,
+    "file": "app/delivery-method/delivery-method.component.ts",
+    "id": "T_a62435aa",
+    "kind": "path",
+    "lane": "app",
+    "line": 79,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 62,
+        "file": "app/delivery-method/delivery-method.component.ts",
+        "line": 79,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/payment', 'shop']))",
+        "unit": ""
+      },
+      {
+        "col": 62,
+        "file": "app/deluxe-user/deluxe-user.component.ts",
+        "line": 91,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/payment', 'deluxe']))",
+        "unit": ""
+      },
+      {
+        "col": 62,
+        "file": "app/wallet/wallet.component.ts",
+        "line": 46,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/payment', 'wallet']))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/payment",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "this.ngZone.run(async () => await this.router.navigate(['/payment', 'shop']))",
+    "unit": ""
+  },
+  {
+    "col": 84,
+    "count": 6,
+    "file": "app/login/login.component.spec.ts",
+    "id": "T_8b10e92d",
+    "kind": "path",
+    "lane": "app",
+    "line": 300,
+    "may_feed_candidates": [
+      "A_F_475f3ff6",
+      "A_F_76d2bdb1"
+    ],
+    "occurrences": [
+      {
+        "col": 84,
+        "file": "app/login/login.component.spec.ts",
+        "line": 300,
+        "side": "A",
+        "snippet": ";(component as any).route = { snapshot: { queryParamMap: { get: () => '/profile' } } }",
+        "unit": ""
+      },
+      {
+        "col": 50,
+        "file": "app/login/login.component.spec.ts",
+        "line": 304,
+        "side": "A",
+        "snippet": "expect(navSpy).toHaveBeenCalledWith('/profile')",
+        "unit": ""
+      },
+      {
+        "col": 79,
+        "file": "app/navbar/navbar.component.spec.ts",
+        "line": 541,
+        "side": "A",
+        "snippet": "expect(replaceSpy).toHaveBeenCalledWith(environment.hostServer + '/profile')",
+        "unit": ""
+      },
+      {
+        "col": 55,
+        "file": "app/navbar/navbar.component.ts",
+        "line": 283,
+        "side": "A",
+        "snippet": "window.location.replace(environment.hostServer + '/profile')",
+        "unit": ""
+      },
+      {
+        "col": 60,
+        "file": "app/sidenav/sidenav.component.spec.ts",
+        "line": 308,
+        "side": "A",
+        "snippet": "expect(replaceSpy.mock.calls[0][0]).toContain('/profile')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/profile",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": ";(component as any).route = { snapshot: { queryParamMap: { get: () => '/profile' } } }",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/product-review.service.ts",
+    "id": "T_51cf059c",
+    "kind": "path",
+    "lane": "app",
+    "line": 35,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/product-review.service.ts",
+        "line": 35,
+        "side": "A",
+        "snippet": "return this.http.patch(this.host + '/reviews', review).pipe(map((response: any) => response.data), catchError(",
+        "unit": ""
+      },
+      {
+        "col": 40,
+        "file": "app/Services/product-review.service.ts",
+        "line": 39,
+        "side": "A",
+        "snippet": "return this.http.post(this.host + '/reviews', { id: _id }).pipe(map((response: any) => response.data), catchEr",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/reviews",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "return this.http.patch(this.host + '/reviews', review).pipe(map((response: any) => response.data), catchError(",
+    "unit": ""
+  },
+  {
+    "col": 59,
+    "count": 2,
+    "file": "app/coding-challenge-page/coding-challenge-page.component.spec.ts",
+    "id": "T_ddbfd61c",
+    "kind": "path",
+    "lane": "app",
+    "line": 213,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 59,
+        "file": "app/coding-challenge-page/coding-challenge-page.component.spec.ts",
+        "line": 213,
+        "side": "A",
+        "snippet": "expect(backButton.getAttribute('href')).toBe('/score-board')",
+        "unit": ""
+      },
+      {
+        "col": 54,
+        "file": "app/coding-challenge-page/coding-challenge-page.component.spec.ts",
+        "line": 302,
+        "side": "A",
+        "snippet": "expect(back!.getAttribute('href')).toBe('/score-board')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/score-board",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "expect(backButton.getAttribute('href')).toBe('/score-board')",
+    "unit": ""
+  },
+  {
+    "col": 39,
+    "count": 6,
+    "file": "app/login/login.component.spec.ts",
+    "id": "T_3cf1ce5f",
+    "kind": "path",
+    "lane": "app",
+    "line": 149,
+    "may_feed_candidates": [
+      "A_F_cb6b6ae4",
+      "A_F_475f3ff6",
+      "A_F_76d2bdb1"
+    ],
+    "occurrences": [
+      {
+        "col": 39,
+        "file": "app/login/login.component.spec.ts",
+        "line": 149,
+        "side": "A",
+        "snippet": "expect(location.path()).toBe('/search')",
+        "unit": ""
+      },
+      {
+        "col": 86,
+        "file": "app/login/login.component.ts",
+        "line": 101,
+        "side": "A",
+        "snippet": "const redirectUrl = this.route.snapshot.queryParamMap.get('redirectUrl') ?? '/search'",
+        "unit": ""
+      },
+      {
+        "col": 49,
+        "file": "app/navbar/navbar.component.spec.ts",
+        "line": 289,
+        "side": "A",
+        "snippet": "expect(location.path()).toBe(encodeURI('/search'))",
+        "unit": ""
+      },
+      {
+        "col": 64,
+        "file": "app/navbar/navbar.component.ts",
+        "line": 222,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/search'], queryParams))",
+        "unit": ""
+      },
+      {
+        "col": 64,
+        "file": "app/navbar/navbar.component.ts",
+        "line": 224,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/search']))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/search",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "expect(location.path()).toBe('/search')",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/code-snippet.service.ts",
+    "id": "T_0922a4dc",
+    "kind": "path",
+    "lane": "app",
+    "line": 28,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/code-snippet.service.ts",
+        "line": 28,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/snippets'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/snippets",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/snippets'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/code-fixes.service.ts",
+    "id": "T_7d85cf7c",
+    "kind": "path",
+    "lane": "app",
+    "line": 26,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/code-fixes.service.ts",
+        "line": 26,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/snippets/fixes'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/snippets/fixes",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/snippets/fixes'",
+    "unit": ""
+  },
+  {
+    "col": 46,
+    "count": 1,
+    "file": "app/Services/vuln-lines.service.ts",
+    "id": "T_b194ca01",
+    "kind": "path",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 46,
+        "file": "app/Services/vuln-lines.service.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "private readonly host = this.hostServer + '/snippets/verdict'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/snippets/verdict",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "private readonly host = this.hostServer + '/snippets/verdict'",
+    "unit": ""
+  },
+  {
+    "col": 35,
+    "count": 1,
+    "file": "app/Services/keys.service.ts",
+    "id": "T_ebea63eb",
+    "kind": "path",
+    "lane": "app",
+    "line": 43,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 35,
+        "file": "app/Services/keys.service.ts",
+        "line": 43,
+        "side": "A",
+        "snippet": "const endpoint = this.host + '/submitKey'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/submitKey",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const endpoint = this.host + '/submitKey'",
+    "unit": ""
+  },
+  {
+    "col": 56,
+    "count": 2,
+    "file": "app/order-history/order-history.component.spec.ts",
+    "id": "T_a4ed2e4f",
+    "kind": "path",
+    "lane": "app",
+    "line": 170,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 56,
+        "file": "app/order-history/order-history.component.spec.ts",
+        "line": 170,
+        "side": "A",
+        "snippet": "expect(router.navigate).toHaveBeenCalledWith(['/track-result'], { queryParams: { id: 'xyz' } })",
+        "unit": ""
+      },
+      {
+        "col": 62,
+        "file": "app/order-history/order-history.component.ts",
+        "line": 120,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/track-result'], {",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/track-result",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "expect(router.navigate).toHaveBeenCalledWith(['/track-result'], { queryParams: { id: 'xyz' } })",
+    "unit": ""
+  },
+  {
+    "col": 68,
+    "count": 1,
+    "file": "app/payment/payment.component.ts",
+    "id": "T_0a8f6d65",
+    "kind": "path",
+    "lane": "app",
+    "line": 222,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 68,
+        "file": "app/payment/payment.component.ts",
+        "line": 222,
+        "side": "A",
+        "snippet": "this.ngZone.run(async () => await this.router.navigate(['/wallet']))",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/wallet",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "this.ngZone.run(async () => await this.router.navigate(['/wallet']))",
+    "unit": ""
+  },
+  {
+    "col": 35,
+    "count": 1,
+    "file": "app/Services/keys.service.ts",
+    "id": "T_7c8d14d7",
+    "kind": "path",
+    "lane": "app",
+    "line": 65,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 35,
+        "file": "app/Services/keys.service.ts",
+        "line": 65,
+        "side": "A",
+        "snippet": "const endpoint = this.host + '/walletExploitAddress'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/walletExploitAddress",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const endpoint = this.host + '/walletExploitAddress'",
+    "unit": ""
+  },
+  {
+    "col": 35,
+    "count": 1,
+    "file": "app/Services/keys.service.ts",
+    "id": "T_18689ea8",
+    "kind": "path",
+    "lane": "app",
+    "line": 54,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 35,
+        "file": "app/Services/keys.service.ts",
+        "line": 54,
+        "side": "A",
+        "snippet": "const endpoint = this.host + '/walletNFTVerify'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/walletNFTVerify",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const endpoint = this.host + '/walletNFTVerify'",
+    "unit": ""
+  },
+  {
+    "col": 87,
+    "count": 5,
+    "file": "app/score-board/components/challenge-card/challenge-card.component.spec.ts",
+    "id": "T_7884d631",
+    "kind": "path",
+    "lane": "app",
+    "line": 164,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 87,
+        "file": "app/score-board/components/challenge-card/challenge-card.component.spec.ts",
+        "line": 164,
+        "side": "A",
+        "snippet": "ChallengeDependencies: [{ name: 'Foo', missing: true, documentation: 'http://docs.example.com' }]",
+        "unit": ""
+      },
+      {
+        "col": 80,
+        "file": "app/score-board/components/challenge-card/challenge-card.component.spec.ts",
+        "line": 167,
+        "side": "A",
+        "snippet": "expect(component.getDependencyDocumentation('Requires Foo')).toBe('http://docs.example.com')",
+        "unit": ""
+      },
+      {
+        "col": 87,
+        "file": "app/score-board/components/challenge-card/challenge-card.component.spec.ts",
+        "line": 173,
+        "side": "A",
+        "snippet": "ChallengeDependencies: [{ name: 'Bar', missing: true, documentation: 'http://docs.example.com' }]",
+        "unit": ""
+      },
+      {
+        "col": 87,
+        "file": "app/score-board/components/challenge-card/challenge-card.component.spec.ts",
+        "line": 258,
+        "side": "A",
+        "snippet": "ChallengeDependencies: [{ name: 'Foo', missing: true, documentation: 'http://docs.example.com' }]",
+        "unit": ""
+      },
+      {
+        "col": 52,
+        "file": "app/score-board/components/challenge-card/challenge-card.component.spec.ts",
+        "line": 263,
+        "side": "A",
+        "snippet": "expect(tag.getAttribute('href')).toBe('http://docs.example.com')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://docs.example.com",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "ChallengeDependencies: [{ name: 'Foo', missing: true, documentation: 'http://docs.example.com' }]",
+    "unit": ""
+  },
+  {
+    "col": 19,
+    "count": 2,
+    "file": "app/ctf-system-wide-notification/ctf-system-wide-notification.component.spec.ts",
+    "id": "T_71439fbe",
+    "kind": "path",
+    "lane": "app",
+    "line": 24,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 19,
+        "file": "app/ctf-system-wide-notification/ctf-system-wide-notification.component.spec.ts",
+        "line": 24,
+        "side": "A",
+        "snippet": "url: 'http://example.com/notify',",
+        "unit": ""
+      },
+      {
+        "col": 53,
+        "file": "app/ctf-system-wide-notification/ctf-system-wide-notification.component.spec.ts",
+        "line": 90,
+        "side": "A",
+        "snippet": "ctf: { systemWideNotifications: { url: 'http://example.com/notify' } }",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://example.com/notify",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "url: 'http://example.com/notify',",
+    "unit": ""
+  },
+  {
+    "col": 40,
+    "count": 1,
+    "file": "app/order-history/order-history.component.spec.ts",
+    "id": "T_3b336ddb",
+    "kind": "path",
+    "lane": "app",
+    "line": 53,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 40,
+        "file": "app/order-history/order-history.component.spec.ts",
+        "line": 53,
+        "side": "A",
+        "snippet": "basketService = { hostServer: 'http://host.example' }",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://host.example",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "basketService = { hostServer: 'http://host.example' }",
+    "unit": ""
+  },
+  {
+    "col": 117,
+    "count": 1,
+    "file": "app/order-completion/order-completion.component.spec.ts",
+    "id": "T_a90a733c",
+    "kind": "path",
+    "lane": "app",
+    "line": 140,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 117,
+        "file": "app/order-completion/order-completion.component.spec.ts",
+        "line": 140,
+        "side": "A",
+        "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { twitterUrl: 'ht",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhorst:42",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { twitterUrl: 'ht",
+    "unit": ""
+  },
+  {
+    "col": 16,
+    "count": 1,
+    "file": "environments/environment.ts",
+    "id": "T_f9489480",
+    "kind": "path",
+    "lane": "app",
+    "line": 12,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 16,
+        "file": "environments/environment.ts",
+        "line": 12,
+        "side": "A",
+        "snippet": "hostServer: 'http://localhost:3000'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "hostServer: 'http://localhost:3000'",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/code-fixes.service.spec.ts",
+    "id": "T_daa57865",
+    "kind": "path",
+    "lane": "app",
+    "line": 53,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/code-fixes.service.spec.ts",
+        "line": 53,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/fixes')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/snippets/fixes",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/fixes')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/code-fixes.service.spec.ts",
+    "id": "T_e59ebac2",
+    "kind": "path",
+    "lane": "app",
+    "line": 27,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/code-fixes.service.spec.ts",
+        "line": 27,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/fixes/testKey')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/code-fixes.service.spec.ts",
+        "line": 40,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/fixes/testKey')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/snippets/fixes/testKey",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/fixes/testKey')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/code-snippet.service.spec.ts",
+    "id": "T_f85d704e",
+    "kind": "path",
+    "lane": "app",
+    "line": 47,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/code-snippet.service.spec.ts",
+        "line": 47,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/missing')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/snippets/missing",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/missing')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 1,
+    "file": "app/Services/code-snippet.service.spec.ts",
+    "id": "T_8ae4f188",
+    "kind": "path",
+    "lane": "app",
+    "line": 33,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/code-snippet.service.spec.ts",
+        "line": 33,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/testChallenge')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/snippets/testChallenge",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/testChallenge')",
+    "unit": ""
+  },
+  {
+    "col": 41,
+    "count": 2,
+    "file": "app/Services/vuln-lines.service.spec.ts",
+    "id": "T_28639dc9",
+    "kind": "path",
+    "lane": "app",
+    "line": 26,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 41,
+        "file": "app/Services/vuln-lines.service.spec.ts",
+        "line": 26,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/verdict')",
+        "unit": ""
+      },
+      {
+        "col": 41,
+        "file": "app/Services/vuln-lines.service.spec.ts",
+        "line": 40,
+        "side": "A",
+        "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/verdict')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:3000/snippets/verdict",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const req = httpMock.expectOne('http://localhost:3000/snippets/verdict')",
+    "unit": ""
+  },
+  {
+    "col": 37,
+    "count": 4,
+    "file": "app/login/login.component.spec.ts",
+    "id": "T_daa1ff4e",
+    "kind": "path",
+    "lane": "app",
+    "line": 245,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 37,
+        "file": "app/login/login.component.spec.ts",
+        "line": 245,
+        "side": "A",
+        "snippet": "{ uri: 'http://localhost:4200' }",
+        "unit": ""
+      },
+      {
+        "col": 49,
+        "file": "app/login/login.component.spec.ts",
+        "line": 253,
+        "side": "A",
+        "snippet": "expect(component.redirectUri).toBe('http://localhost:4200')",
+        "unit": ""
+      },
+      {
+        "col": 37,
+        "file": "app/login/login.component.spec.ts",
+        "line": 262,
+        "side": "A",
+        "snippet": "{ uri: 'http://localhost:4200', proxy: 'http://proxy.local' }",
+        "unit": ""
+      },
+      {
+        "col": 38,
+        "file": "app/login/login.component.spec.ts",
+        "line": 332,
+        "side": "A",
+        "snippet": "component.redirectUri = 'http://localhost:4200'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://localhost:4200",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "{ uri: 'http://localhost:4200' }",
+    "unit": ""
+  },
+  {
+    "col": 37,
+    "count": 1,
+    "file": "app/login/login.component.spec.ts",
+    "id": "T_2ac67836",
+    "kind": "path",
+    "lane": "app",
+    "line": 278,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 37,
+        "file": "app/login/login.component.spec.ts",
+        "line": 278,
+        "side": "A",
+        "snippet": "{ uri: 'http://other.host' }",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://other.host",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "{ uri: 'http://other.host' }",
+    "unit": ""
+  },
+  {
+    "col": 69,
+    "count": 2,
+    "file": "app/login/login.component.spec.ts",
+    "id": "T_58d01eb3",
+    "kind": "path",
+    "lane": "app",
+    "line": 262,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 69,
+        "file": "app/login/login.component.spec.ts",
+        "line": 262,
+        "side": "A",
+        "snippet": "{ uri: 'http://localhost:4200', proxy: 'http://proxy.local' }",
+        "unit": ""
+      },
+      {
+        "col": 49,
+        "file": "app/login/login.component.spec.ts",
+        "line": 268,
+        "side": "A",
+        "snippet": "expect(component.redirectUri).toBe('http://proxy.local')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://proxy.local",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "{ uri: 'http://localhost:4200', proxy: 'http://proxy.local' }",
+    "unit": ""
+  },
+  {
+    "col": 52,
+    "count": 1,
+    "file": "app/photo-wall/photo-wall.component.ts",
+    "id": "T_19576742",
+    "kind": "path",
+    "lane": "app",
+    "line": 86,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 52,
+        "file": "app/photo-wall/photo-wall.component.ts",
+        "line": 86,
+        "side": "A",
+        "snippet": "this.blueSkyHandle = blueSkyUrl.replace('https://bsky.app/profile/', '@')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://bsky.app/profile/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "this.blueSkyHandle = blueSkyUrl.replace('https://bsky.app/profile/', '@')",
+    "unit": ""
+  },
+  {
+    "col": 96,
+    "count": 1,
+    "file": "app/photo-wall/photo-wall.component.spec.ts",
+    "id": "T_e4066b7f",
+    "kind": "path",
+    "lane": "app",
+    "line": 259,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 96,
+        "file": "app/photo-wall/photo-wall.component.spec.ts",
+        "line": 259,
+        "side": "A",
+        "snippet": "application: { social: { twitterUrl: 'https://twitter.com/juice', blueSkyUrl: 'https://bsky.app/profile/juice'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://bsky.app/profile/juice",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "application: { social: { twitterUrl: 'https://twitter.com/juice', blueSkyUrl: 'https://bsky.app/profile/juice'",
+    "unit": ""
+  },
+  {
+    "col": 117,
+    "count": 1,
+    "file": "app/photo-wall/photo-wall.component.spec.ts",
+    "id": "T_c47c20f9",
+    "kind": "path",
+    "lane": "app",
+    "line": 159,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 117,
+        "file": "app/photo-wall/photo-wall.component.spec.ts",
+        "line": 159,
+        "side": "A",
+        "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { blueSkyUrl: 'ht",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://bsky.app/profile/owasp",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { blueSkyUrl: 'ht",
+    "unit": ""
+  },
+  {
+    "col": 51,
+    "count": 1,
+    "file": "app/photo-wall/photo-wall.component.spec.ts",
+    "id": "T_6c4f5467",
+    "kind": "path",
+    "lane": "app",
+    "line": 185,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 51,
+        "file": "app/photo-wall/photo-wall.component.spec.ts",
+        "line": 185,
+        "side": "A",
+        "snippet": "application: { social: { blueSkyUrl: 'https://bsky.app/profile/owasp/', mastodonUrl: 'https://mastodon.social/",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://bsky.app/profile/owasp/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "application: { social: { blueSkyUrl: 'https://bsky.app/profile/owasp/', mastodonUrl: 'https://mastodon.social/",
+    "unit": ""
+  },
+  {
+    "col": 143,
+    "count": 1,
+    "file": "app/photo-wall/photo-wall.component.spec.ts",
+    "id": "T_e8c670fb",
+    "kind": "path",
+    "lane": "app",
+    "line": 259,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 143,
+        "file": "app/photo-wall/photo-wall.component.spec.ts",
+        "line": 259,
+        "side": "A",
+        "snippet": "application: { social: { twitterUrl: 'https://twitter.com/juice', blueSkyUrl: 'https://bsky.app/profile/juice'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://mastodon.social/@juice",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "application: { social: { twitterUrl: 'https://twitter.com/juice', blueSkyUrl: 'https://bsky.app/profile/juice'",
+    "unit": ""
+  },
+  {
+    "col": 118,
+    "count": 1,
+    "file": "app/photo-wall/photo-wall.component.spec.ts",
+    "id": "T_1d041519",
+    "kind": "path",
+    "lane": "app",
+    "line": 165,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 118,
+        "file": "app/photo-wall/photo-wall.component.spec.ts",
+        "line": 165,
+        "side": "A",
+        "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { mastodonUrl: 'h",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://mastodon.social/@owasp",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { mastodonUrl: 'h",
+    "unit": ""
+  },
+  {
+    "col": 99,
+    "count": 1,
+    "file": "app/photo-wall/photo-wall.component.spec.ts",
+    "id": "T_f62237c5",
+    "kind": "path",
+    "lane": "app",
+    "line": 185,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 99,
+        "file": "app/photo-wall/photo-wall.component.spec.ts",
+        "line": 185,
+        "side": "A",
+        "snippet": "application: { social: { blueSkyUrl: 'https://bsky.app/profile/owasp/', mastodonUrl: 'https://mastodon.social/",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://mastodon.social/@owasp/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "application: { social: { blueSkyUrl: 'https://bsky.app/profile/owasp/', mastodonUrl: 'https://mastodon.social/",
+    "unit": ""
+  },
+  {
+    "col": 25,
+    "count": 12,
+    "file": "app/score-board/components/challenge-card/challenge-card.component.spec.ts",
+    "id": "T_a02d6bb5",
+    "kind": "path",
+    "lane": "app",
+    "line": 18,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 25,
+        "file": "app/score-board/components/challenge-card/challenge-card.component.spec.ts",
+        "line": 18,
+        "side": "A",
+        "snippet": "mitigationUrl: 'https://owasp.example.com',",
+        "unit": ""
+      },
+      {
+        "col": 29,
+        "file": "app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.spec.ts",
+        "line": 15,
+        "side": "A",
+        "snippet": "mitigationUrl: 'https://owasp.example.com',",
+        "unit": ""
+      },
+      {
+        "col": 29,
+        "file": "app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.spec.ts",
+        "line": 24,
+        "side": "A",
+        "snippet": "mitigationUrl: 'https://owasp.example.com',",
+        "unit": ""
+      },
+      {
+        "col": 33,
+        "file": "app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.spec.ts",
+        "line": 57,
+        "side": "A",
+        "snippet": "mitigationUrl: 'https://owasp.example.com',",
+        "unit": ""
+      },
+      {
+        "col": 33,
+        "file": "app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.spec.ts",
+        "line": 74,
+        "side": "A",
+        "snippet": "mitigationUrl: 'https://owasp.example.com',",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://owasp.example.com",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "mitigationUrl: 'https://owasp.example.com',",
+    "unit": ""
+  },
+  {
+    "col": 34,
+    "count": 3,
+    "file": "app/faucet/faucet.component.ts",
+    "id": "T_3133f429",
+    "kind": "path",
+    "lane": "app",
+    "line": 189,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 34,
+        "file": "app/faucet/faucet.component.ts",
+        "line": 189,
+        "side": "A",
+        "snippet": "blockExplorerUrls: ['https://sepolia.etherscan.io/']",
+        "unit": ""
+      },
+      {
+        "col": 34,
+        "file": "app/wallet-web3/wallet-web3.component.ts",
+        "line": 154,
+        "side": "A",
+        "snippet": "blockExplorerUrls: ['https://sepolia.etherscan.io/']",
+        "unit": ""
+      },
+      {
+        "col": 34,
+        "file": "app/web3-sandbox/web3-sandbox.component.ts",
+        "line": 318,
+        "side": "A",
+        "snippet": "blockExplorerUrls: ['https://sepolia.etherscan.io/']",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://sepolia.etherscan.io/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "blockExplorerUrls: ['https://sepolia.etherscan.io/']",
+    "unit": ""
+  },
+  {
+    "col": 92,
+    "count": 2,
+    "file": "app/about/about.component.spec.ts",
+    "id": "T_b3919445",
+    "kind": "path",
+    "lane": "app",
+    "line": 239,
+    "may_feed_candidates": [
+      "A_F_50444679",
+      "A_F_50444679x2"
+    ],
+    "occurrences": [
+      {
+        "col": 92,
+        "file": "app/about/about.component.spec.ts",
+        "line": 239,
+        "side": "A",
+        "snippet": "const f = renderWithSocial({ twitterUrl: 'https://twitter.example', slackUrl: 'https://slack.example' })",
+        "unit": ""
+      },
+      {
+        "col": 38,
+        "file": "app/about/about.component.spec.ts",
+        "line": 249,
+        "side": "A",
+        "snippet": "expect(hrefs).toContain('https://slack.example')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://slack.example",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const f = renderWithSocial({ twitterUrl: 'https://twitter.example', slackUrl: 'https://slack.example' })",
+    "unit": ""
+  },
+  {
+    "col": 85,
+    "count": 2,
+    "file": "app/order-completion/order-completion.component.ts",
+    "id": "T_2410e4eb",
+    "kind": "path",
+    "lane": "app",
+    "line": 75,
+    "may_feed_candidates": [
+      "A_F_fd3ca623"
+    ],
+    "occurrences": [
+      {
+        "col": 85,
+        "file": "app/order-completion/order-completion.component.ts",
+        "line": 75,
+        "side": "A",
+        "snippet": "this.tweetText += config.application.social.twitterUrl.replace('https://twitter.com/', '@')",
+        "unit": ""
+      },
+      {
+        "col": 78,
+        "file": "app/photo-wall/photo-wall.component.ts",
+        "line": 79,
+        "side": "A",
+        "snippet": "this.twitterHandle = config.application.social.twitterUrl.replace('https://twitter.com/', '@')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://twitter.com/",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "this.tweetText += config.application.social.twitterUrl.replace('https://twitter.com/', '@')",
+    "unit": ""
+  },
+  {
+    "col": 117,
+    "count": 1,
+    "file": "app/order-completion/order-completion.component.spec.ts",
+    "id": "T_45c8d7cb",
+    "kind": "path",
+    "lane": "app",
+    "line": 126,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 117,
+        "file": "app/order-completion/order-completion.component.spec.ts",
+        "line": 126,
+        "side": "A",
+        "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { twitterUrl: 'ht",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://twitter.com/bkimminich",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { twitterUrl: 'ht",
+    "unit": ""
+  },
+  {
+    "col": 55,
+    "count": 1,
+    "file": "app/photo-wall/photo-wall.component.spec.ts",
+    "id": "T_4a65d563",
+    "kind": "path",
+    "lane": "app",
+    "line": 259,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 55,
+        "file": "app/photo-wall/photo-wall.component.spec.ts",
+        "line": 259,
+        "side": "A",
+        "snippet": "application: { social: { twitterUrl: 'https://twitter.com/juice', blueSkyUrl: 'https://bsky.app/profile/juice'",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://twitter.com/juice",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "application: { social: { twitterUrl: 'https://twitter.com/juice', blueSkyUrl: 'https://bsky.app/profile/juice'",
+    "unit": ""
+  },
+  {
+    "col": 117,
+    "count": 1,
+    "file": "app/order-completion/order-completion.component.spec.ts",
+    "id": "T_b45ee2c7",
+    "kind": "path",
+    "lane": "app",
+    "line": 133,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 117,
+        "file": "app/order-completion/order-completion.component.spec.ts",
+        "line": 133,
+        "side": "A",
+        "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { twitterUrl: 'ht",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://twitter.com/owasp_juiceshop",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { twitterUrl: 'ht",
+    "unit": ""
+  },
+  {
+    "col": 117,
+    "count": 1,
+    "file": "app/photo-wall/photo-wall.component.spec.ts",
+    "id": "T_938e3b1f",
+    "kind": "path",
+    "lane": "app",
+    "line": 153,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 117,
+        "file": "app/photo-wall/photo-wall.component.spec.ts",
+        "line": 153,
+        "side": "A",
+        "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { twitterUrl: 'ht",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://twitter.com/twitter",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { social: { twitterUrl: 'ht",
+    "unit": ""
+  },
+  {
+    "col": 55,
+    "count": 3,
+    "file": "app/about/about.component.spec.ts",
+    "id": "T_388f0e59",
+    "kind": "path",
+    "lane": "app",
+    "line": 239,
+    "may_feed_candidates": [
+      "A_F_50444679",
+      "A_F_50444679x2"
+    ],
+    "occurrences": [
+      {
+        "col": 55,
+        "file": "app/about/about.component.spec.ts",
+        "line": 239,
+        "side": "A",
+        "snippet": "const f = renderWithSocial({ twitterUrl: 'https://twitter.example', slackUrl: 'https://slack.example' })",
+        "unit": ""
+      },
+      {
+        "col": 38,
+        "file": "app/about/about.component.spec.ts",
+        "line": 248,
+        "side": "A",
+        "snippet": "expect(hrefs).toContain('https://twitter.example')",
+        "unit": ""
+      },
+      {
+        "col": 55,
+        "file": "app/about/about.component.spec.ts",
+        "line": 266,
+        "side": "A",
+        "snippet": "const f = renderWithSocial({ twitterUrl: 'https://twitter.example' })",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://twitter.example",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const f = renderWithSocial({ twitterUrl: 'https://twitter.example', slackUrl: 'https://slack.example' })",
+    "unit": ""
+  },
+  {
+    "col": 179,
+    "count": 1,
+    "file": "index.html",
+    "id": "T_0cb3b39f",
+    "kind": "path",
+    "lane": "app",
+    "line": 26,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 179,
+        "file": "index.html",
+        "line": 26,
+        "side": "A",
+        "snippet": "\"content\": { \"message\": \"This website uses fruit cookies to ensure you get the juiciest tracking experience.\",",
+        "unit": "script#1"
+      }
+    ],
+    "origin": "app",
+    "path": "https://www.youtube.com/watch?v=9PnbKL3wuH4",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "\"content\": { \"message\": \"This website uses fruit cookies to ensure you get the juiciest tracking experience.\",",
+    "unit": "script#1"
+  },
+  {
+    "col": 63,
+    "count": 1,
+    "file": "hacking-instructor/index.ts",
+    "id": "T_1799b16c",
+    "kind": "asset",
+    "lane": "app",
+    "line": 123,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 63,
+        "file": "hacking-instructor/index.ts",
+        "line": 123,
+        "side": "A",
+        "snippet": "const picture = createElement('img', pictureStyles, { src: '/assets/public/images/hackingInstructor.png' })",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "/assets/public/images/hackingInstructor.png",
+    "same_origin": true,
+    "sides": [
+      "A"
+    ],
+    "snippet": "const picture = createElement('img', pictureStyles, { src: '/assets/public/images/hackingInstructor.png' })",
+    "unit": ""
+  },
+  {
+    "col": 47,
+    "count": 1,
+    "file": "app/order-history/order-history.component.spec.ts",
+    "id": "T_90bf0f03",
+    "kind": "asset",
+    "lane": "app",
+    "line": 163,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 47,
+        "file": "app/order-history/order-history.component.spec.ts",
+        "line": 163,
+        "side": "A",
+        "snippet": "expect(openSpy).toHaveBeenCalledWith('http://host.example/ftp/order_abc123.pdf', '_blank')",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://host.example/ftp/order_abc123.pdf",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "expect(openSpy).toHaveBeenCalledWith('http://host.example/ftp/order_abc123.pdf', '_blank')",
+    "unit": ""
+  },
+  {
+    "col": 101,
+    "count": 1,
+    "file": "app/deluxe-user/deluxe-user.component.spec.ts",
+    "id": "T_8ac9f421",
+    "kind": "asset",
+    "lane": "app",
+    "line": 116,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 101,
+        "file": "app/deluxe-user/deluxe-user.component.spec.ts",
+        "line": 116,
+        "side": "A",
+        "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { logo: 'http://test.com/lo",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "http://test.com/logo.jpg",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { logo: 'http://test.com/lo",
+    "unit": ""
+  },
+  {
+    "col": 105,
+    "count": 1,
+    "file": "app/navbar/navbar.component.spec.ts",
+    "id": "T_3877fe2b",
+    "kind": "asset",
+    "lane": "app",
+    "line": 467,
+    "may_feed_candidates": [],
+    "occurrences": [
+      {
+        "col": 105,
+        "file": "app/navbar/navbar.component.spec.ts",
+        "line": 467,
+        "side": "A",
+        "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { logo: 'https://example.co",
+        "unit": ""
+      }
+    ],
+    "origin": "app",
+    "path": "https://example.com/path/my%20logo.png",
+    "same_origin": false,
+    "sides": [
+      "A"
+    ],
+    "snippet": "configurationService.getApplicationConfiguration.mockReturnValue(of({ application: { logo: 'https://example.co",
+    "unit": ""
+  }
+]
